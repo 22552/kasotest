@@ -1,5 +1,4519 @@
 [
   {
+    "id": 338831950,
+    "user": "yuto-ba",
+    "user_id": 162125994,
+    "datetime": "2026-12-06T07:07:32.000Z",
+    "content": "こんにちはー",
+    "replies": []
+  },
+  {
+    "id": 338831639,
+    "user": "allm10",
+    "user_id": 174758383,
+    "datetime": "2026-12-06T07:01:30.000Z",
+    "content": "阪神キャットーズね",
+    "replies": []
+  },
+  {
+    "id": 338831557,
+    "user": "Higasiki_801",
+    "user_id": 180008853,
+    "datetime": "2026-12-06T07:00:06.000Z",
+    "content": "https://scratch.mit.edu/projects/1446878860 これなんか違うってなるんだけどなんでか教えて　てかアドバイスちょうだい",
+    "replies": [
+      {
+        "id": 338831595,
+        "user": "Higasiki_801",
+        "user_id": 180008853,
+        "datetime": "2026-12-06T07:00:47.000Z",
+        "content": "なんかクリスマスツリーもっと奥でいいかも",
+        "replies": []
+      },
+      {
+        "id": 338831608,
+        "user": "Deutsches_Re1ch-sub",
+        "user_id": 176003034,
+        "datetime": "2026-12-06T07:01:04.000Z",
+        "content": "ガソスタがボケてなくてベンチとかクリスマスツリーがボケすぎてるからだと思う。",
+        "replies": []
+      },
+      {
+        "id": 338831804,
+        "user": "Higasiki_801",
+        "user_id": 180008853,
+        "datetime": "2026-12-06T07:04:25.000Z",
+        "content": "わかった",
+        "replies": []
+      },
+      {
+        "id": 338831827,
+        "user": "kaso_heaven",
+        "user_id": 179897462,
+        "datetime": "2026-12-06T07:04:55.000Z",
+        "content": "雪が後ろにしか降ってないのが違和感",
+        "replies": []
+      },
+      {
+        "id": 338831928,
+        "user": "Higasiki_801",
+        "user_id": 180008853,
+        "datetime": "2026-12-06T07:07:09.000Z",
+        "content": "ぐぬぬ\u0026hellip;まぁそうか",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338831546,
+    "user": "TenpyouTumugi",
+    "user_id": 162263910,
+    "datetime": "2026-12-06T06:59:56.000Z",
+    "content": "ただ今帰りました。",
+    "replies": [
+      {
+        "id": 338831577,
+        "user": "kaso_heaven",
+        "user_id": 179897462,
+        "datetime": "2026-12-06T07:00:31.000Z",
+        "content": "おかえりはーと",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338831525,
+    "user": "hasaku517",
+    "user_id": 148772919,
+    "datetime": "2026-12-06T06:59:24.000Z",
+    "content": "今日デルタ物売るくらいでしかログインできてない\u0026hellip;\u0026hellip;親にスマホ没収されて今俺のスマホは母親のカバンの中で母親と叔母と一緒にオペラ鑑賞してる",
+    "replies": []
+  },
+  {
+    "id": 338831476,
+    "user": "Higasiki_801",
+    "user_id": 180008853,
+    "datetime": "2026-12-06T06:58:28.000Z",
+    "content": "ガチイク‼️",
+    "replies": []
+  },
+  {
+    "id": 338831442,
+    "user": "Deutsches_Re1ch-sub",
+    "user_id": 176003034,
+    "datetime": "2026-12-06T06:57:35.000Z",
+    "content": "s211824@gunma1.ed.jp",
+    "replies": []
+  },
+  {
+    "id": 338831406,
+    "user": "allm10",
+    "user_id": 174758383,
+    "datetime": "2026-12-06T06:57:01.000Z",
+    "content": "おい、ビリの奴",
+    "replies": []
+  },
+  {
+    "id": 338831369,
+    "user": "pkhtrk4",
+    "user_id": 180836054,
+    "datetime": "2026-12-06T06:56:13.000Z",
+    "content": "しね",
+    "replies": [
+      {
+        "id": 338831390,
+        "user": "pkhtrk4",
+        "user_id": 180836054,
+        "datetime": "2026-12-06T06:56:44.000Z",
+        "content": "おくるとこまちがえた",
+        "replies": []
+      },
+      {
+        "id": 338831431,
+        "user": "yuto-ba",
+        "user_id": 162125994,
+        "datetime": "2026-12-06T06:57:24.000Z",
+        "content": "www",
+        "replies": []
+      },
+      {
+        "id": 338831453,
+        "user": "allm10",
+        "user_id": 174758383,
+        "datetime": "2026-12-06T06:58:06.000Z",
+        "content": "やめてね",
+        "replies": []
+      },
+      {
+        "id": 338831514,
+        "user": "kaso_heaven",
+        "user_id": 179897462,
+        "datetime": "2026-12-06T06:59:20.000Z",
+        "content": "阪神ファンってことでおけ？",
+        "replies": []
+      },
+      {
+        "id": 338831586,
+        "user": "pkhtrk4",
+        "user_id": 180836054,
+        "datetime": "2026-12-06T07:00:38.000Z",
+        "content": "大阪府民は必然的にそう",
+        "replies": []
+      },
+      {
+        "id": 338831673,
+        "user": "kaso_heaven",
+        "user_id": 179897462,
+        "datetime": "2026-12-06T07:02:06.000Z",
+        "content": "お断りっくす...",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338831314,
+    "user": "Deutsches_Re1ch-sub",
+    "user_id": 176003034,
+    "datetime": "2026-12-06T06:55:14.000Z",
+    "content": "群馬住みねありがと(笑)",
+    "replies": []
+  },
+  {
+    "id": 338831288,
+    "user": "Deutsches_Re1ch-sub",
+    "user_id": 176003034,
+    "datetime": "2026-12-06T06:54:37.000Z",
+    "content": "あっ癖で",
+    "replies": []
+  },
+  {
+    "id": 338831283,
+    "user": "yuto-ba",
+    "user_id": 162125994,
+    "datetime": "2026-12-06T06:54:31.000Z",
+    "content": "空気化されても他のところ行けばいいだけだし",
+    "replies": [
+      {
+        "id": 338831308,
+        "user": "Higasiki_801",
+        "user_id": 180008853,
+        "datetime": "2026-12-06T06:55:06.000Z",
+        "content": "そういう問題ではない (そういう問題ではない)",
+        "replies": []
+      },
+      {
+        "id": 338831336,
+        "user": "Deutsches_Re1ch-sub",
+        "user_id": 176003034,
+        "datetime": "2026-12-06T06:55:27.000Z",
+        "content": "そういう問題ではない (そういう問題ではない)",
+        "replies": []
+      },
+      {
+        "id": 338831367,
+        "user": "pq9q",
+        "user_id": 180856011,
+        "datetime": "2026-12-06T06:56:11.000Z",
+        "content": "そういう問題ではない (そういう問題ではない)",
+        "replies": []
+      },
+      {
+        "id": 338831410,
+        "user": "gedo_1",
+        "user_id": 167416147,
+        "datetime": "2026-12-06T06:57:04.000Z",
+        "content": "そういう問題ではない (そういう問題ではない)",
+        "replies": []
+      },
+      {
+        "id": 338831543,
+        "user": "kaso_heaven",
+        "user_id": 179897462,
+        "datetime": "2026-12-06T06:59:49.000Z",
+        "content": "そういう問題ではない (そういう問題ではない)",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338831224,
+    "user": "wzsxd",
+    "user_id": 150182756,
+    "datetime": "2026-12-06T06:53:23.000Z",
+    "content": "わぁ",
+    "replies": []
+  },
+  {
+    "id": 338831222,
+    "user": "Higasiki_801",
+    "user_id": 180008853,
+    "datetime": "2026-12-06T06:53:23.000Z",
+    "content": "別に空気化レベルではない",
+    "replies": []
+  },
+  {
+    "id": 338831193,
+    "user": "kira_1852",
+    "user_id": 179430221,
+    "datetime": "2026-12-06T06:52:39.000Z",
+    "content": "@g_75 パスワード 114514",
+    "replies": [
+      {
+        "id": 338831245,
+        "user": "Higasiki_801",
+        "user_id": 180008853,
+        "datetime": "2026-12-06T06:53:43.000Z",
+        "content": "これなに",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338831153,
+    "user": "Deutsches_Re1ch-sub",
+    "user_id": 176003034,
+    "datetime": "2026-12-06T06:51:59.000Z",
+    "content": "https://scratch.mit.edu/get_i%6d%61ge/p%72oject/1448380558_5000x5000.png\n有能マネですどうも。",
+    "replies": []
+  },
+  {
+    "id": 338831148,
+    "user": "pkhtrk4",
+    "user_id": 180836054,
+    "datetime": "2026-12-06T06:51:55.000Z",
+    "content": "悪質じゃないから別に放電するほどのことでも、",
+    "replies": []
+  },
+  {
+    "id": 338831137,
+    "user": "Higasiki_801",
+    "user_id": 180008853,
+    "datetime": "2026-12-06T06:51:42.000Z",
+    "content": "ちょっと何も知らないから教えて　一応マネ",
+    "replies": [
+      {
+        "id": 338831170,
+        "user": "Deutsches_Re1ch-sub",
+        "user_id": 176003034,
+        "datetime": "2026-12-06T06:52:09.000Z",
+        "content": "https://scratch.mit.edu/get_i%6d%61ge/p%72oject/1448380558_5000x5000.png",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338831123,
+    "user": "Yubatouhu",
+    "user_id": 177691323,
+    "datetime": "2026-12-06T06:51:25.000Z",
+    "content": "落ち",
+    "replies": []
+  },
+  {
+    "id": 338831109,
+    "user": "pq9q",
+    "user_id": 180856011,
+    "datetime": "2026-12-06T06:51:08.000Z",
+    "content": "スクショすんの忘れてた",
+    "replies": []
+  },
+  {
+    "id": 338831060,
+    "user": "yuto-ba",
+    "user_id": 162125994,
+    "datetime": "2026-12-06T06:50:06.000Z",
+    "content": "みんなは年越し何するの？",
+    "replies": []
+  },
+  {
+    "id": 338831059,
+    "user": "Yubatouhu",
+    "user_id": 177691323,
+    "datetime": "2026-12-06T06:50:05.000Z",
+    "content": "他スタ投下ってどこに投下",
+    "replies": []
+  },
+  {
+    "id": 338831046,
+    "user": "pq9q",
+    "user_id": 180856011,
+    "datetime": "2026-12-06T06:49:53.000Z",
+    "content": "https://www2.nhk.or.jp/archives/movies/?id=D0009010503_00000",
+    "replies": []
+  },
+  {
+    "id": 338831027,
+    "user": "-_sado_-",
+    "user_id": 126903299,
+    "datetime": "2026-12-06T06:49:36.000Z",
+    "content": "スペ増ガン積み銀モデ許さない",
+    "replies": [
+      {
+        "id": 338831208,
+        "user": "gedo_1",
+        "user_id": 167416147,
+        "datetime": "2026-12-06T06:53:00.000Z",
+        "content": "ごめんちゃい全部積んでます",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338830983,
+    "user": "gedo_1",
+    "user_id": 167416147,
+    "datetime": "2026-12-06T06:48:50.000Z",
+    "content": "泣きそう",
+    "replies": []
+  },
+  {
+    "id": 338830974,
+    "user": "Higasiki_801",
+    "user_id": 180008853,
+    "datetime": "2026-12-06T06:48:39.000Z",
+    "content": "とりあえずスクショちょうだい",
+    "replies": []
+  },
+  {
+    "id": 338830963,
+    "user": "Deutsches_Re1ch-sub",
+    "user_id": 176003034,
+    "datetime": "2026-12-06T06:48:27.000Z",
+    "content": "まぁ一回目だし反省してようなので\u0026hellip;",
+    "replies": []
+  },
+  {
+    "id": 338830921,
+    "user": "gedo_1",
+    "user_id": 167416147,
+    "datetime": "2026-12-06T06:47:30.000Z",
+    "content": "首切るか放電されるか",
+    "replies": []
+  },
+  {
+    "id": 338830884,
+    "user": "Higasiki_801",
+    "user_id": 180008853,
+    "datetime": "2026-12-06T06:46:48.000Z",
+    "content": "ひなつなにしたの笑",
+    "replies": [
+      {
+        "id": 338830902,
+        "user": "gedo_1",
+        "user_id": 167416147,
+        "datetime": "2026-12-06T06:47:10.000Z",
+        "content": "他スタ投下",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338830848,
+    "user": "yuto-ba",
+    "user_id": 162125994,
+    "datetime": "2026-12-06T06:46:06.000Z",
+    "content": "もうやめましょ　\n話変えましょ",
+    "replies": []
+  },
+  {
+    "id": 338830834,
+    "user": "Higasiki_801",
+    "user_id": 180008853,
+    "datetime": "2026-12-06T06:45:50.000Z",
+    "content": "あ、でも日曜はパパがテレビでゲームしてるから一気見は無理かも",
+    "replies": [
+      {
+        "id": 338830954,
+        "user": "kaso_heaven",
+        "user_id": 179897462,
+        "datetime": "2026-12-06T06:48:16.000Z",
+        "content": "パレがテパビ...？(難聴)",
+        "replies": []
+      },
+      {
+        "id": 338830993,
+        "user": "Higasiki_801",
+        "user_id": 180008853,
+        "datetime": "2026-12-06T06:48:58.000Z",
+        "content": "(パレは)ま、まずい",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338830830,
+    "user": "gedo_1",
+    "user_id": 167416147,
+    "datetime": "2026-12-06T06:45:43.000Z",
+    "content": "深夜スタのやつ踏んでしまっただけなんやガチで",
+    "replies": [
+      {
+        "id": 338830906,
+        "user": "Compass-14",
+        "user_id": 173036294,
+        "datetime": "2026-12-06T06:47:15.000Z",
+        "content": "ここで言うのではなく空気化の判断をするマネとかそっちの人に直接言えばいいかと、",
+        "replies": []
+      },
+      {
+        "id": 338830948,
+        "user": "gedo_1",
+        "user_id": 167416147,
+        "datetime": "2026-12-06T06:48:08.000Z",
+        "content": "わざわざマネ2人に会いに行かなくてはならないのか",
+        "replies": []
+      },
+      {
+        "id": 338830967,
+        "user": "gedo_1",
+        "user_id": 167416147,
+        "datetime": "2026-12-06T06:48:31.000Z",
+        "content": "それならここで行ったほうが早い状況も飲み込めるし",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338830816,
+    "user": "gedo_1",
+    "user_id": 167416147,
+    "datetime": "2026-12-06T06:45:23.000Z",
+    "content": "まーじでごめん今なら死ねるわ",
+    "replies": []
+  },
+  {
+    "id": 338830786,
+    "user": "Yubatouhu",
+    "user_id": 177691323,
+    "datetime": "2026-12-06T06:44:51.000Z",
+    "content": "最悪煽ったやつ放電されるからやめといたほうがいいと思う",
+    "replies": []
+  },
+  {
+    "id": 338830780,
+    "user": "kira_1852",
+    "user_id": 179430221,
+    "datetime": "2026-12-06T06:44:43.000Z",
+    "content": "わたまっくす引退か",
+    "replies": [
+      {
+        "id": 338830864,
+        "user": "-Ghetti9",
+        "user_id": 160895950,
+        "datetime": "2026-12-06T06:46:27.000Z",
+        "content": "そうなん!?\n",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338830769,
+    "user": "yuto-ba",
+    "user_id": 162125994,
+    "datetime": "2026-12-06T06:44:26.000Z",
+    "content": "もう年越しだね",
+    "replies": []
+  },
+  {
+    "id": 338830726,
+    "user": "gedo_1",
+    "user_id": 167416147,
+    "datetime": "2026-12-06T06:43:31.000Z",
+    "content": "もーやだがちでよ",
+    "replies": []
+  },
+  {
+    "id": 338830717,
+    "user": "Compass-14",
+    "user_id": 173036294,
+    "datetime": "2026-12-06T06:43:18.000Z",
+    "content": "ただいまー　模試から帰宅　疲れた",
+    "replies": [
+      {
+        "id": 338830744,
+        "user": "kaso_heaven",
+        "user_id": 179897462,
+        "datetime": "2026-12-06T06:43:57.000Z",
+        "content": "お疲れ様〜",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338830694,
+    "user": "kaso_heaven",
+    "user_id": 179897462,
+    "datetime": "2026-12-06T06:42:39.000Z",
+    "content": "さいやく　なんもみてなかった",
+    "replies": []
+  },
+  {
+    "id": 338830693,
+    "user": "_moeP_",
+    "user_id": 174216498,
+    "datetime": "2026-12-06T06:42:39.000Z",
+    "content": "散歩するかしないか\u0026hellip;",
+    "replies": []
+  },
+  {
+    "id": 338830678,
+    "user": "gedo_1",
+    "user_id": 167416147,
+    "datetime": "2026-12-06T06:42:13.000Z",
+    "content": "あかんyodo うざすぎる",
+    "replies": [
+      {
+        "id": 338831789,
+        "user": "yuto-ba",
+        "user_id": 162125994,
+        "datetime": "2026-12-06T07:04:06.000Z",
+        "content": "Yodo誰だよ",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338830660,
+    "user": "gedo_1",
+    "user_id": 167416147,
+    "datetime": "2026-12-06T06:41:48.000Z",
+    "content": "スプラしてくるわ",
+    "replies": [
+      {
+        "id": 338830672,
+        "user": "Yubatouhu",
+        "user_id": 177691323,
+        "datetime": "2026-12-06T06:42:02.000Z",
+        "content": "いてら",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338830642,
+    "user": "Deutsches_Re1ch-sub",
+    "user_id": 176003034,
+    "datetime": "2026-12-06T06:41:32.000Z",
+    "content": "スクショしといたで(^^)",
+    "replies": [
+      {
+        "id": 338830729,
+        "user": "pkhtrk4",
+        "user_id": 180836054,
+        "datetime": "2026-12-06T06:43:35.000Z",
+        "content": "お前マネなら注意しろ",
+        "replies": []
+      },
+      {
+        "id": 338830778,
+        "user": "Deutsches_Re1ch-sub",
+        "user_id": 176003034,
+        "datetime": "2026-12-06T06:44:40.000Z",
+        "content": "消されたからこれ以上何も言えん",
+        "replies": []
+      },
+      {
+        "id": 338830893,
+        "user": "Deutsches_Re1ch-sub",
+        "user_id": 176003034,
+        "datetime": "2026-12-06T06:46:56.000Z",
+        "content": "魚拓は遅れてしまった",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338830630,
+    "user": "gedo_1",
+    "user_id": 167416147,
+    "datetime": "2026-12-06T06:41:16.000Z",
+    "content": "空気化確定で吐き気してきた1年ぶりかよ最悪やな",
+    "replies": [
+      {
+        "id": 338830696,
+        "user": "yuto-ba",
+        "user_id": 162125994,
+        "datetime": "2026-12-06T06:42:42.000Z",
+        "content": "多分大丈夫",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338830616,
+    "user": "Higasiki_801",
+    "user_id": 180008853,
+    "datetime": "2026-12-06T06:40:59.000Z",
+    "content": "正直休日ってやることないしテレビもおんもないし暇つぶしのためにネットの海彷徨ってても楽しくないから平日の方がすき",
+    "replies": [
+      {
+        "id": 338830652,
+        "user": "Higasiki_801",
+        "user_id": 180008853,
+        "datetime": "2026-12-06T06:41:42.000Z",
+        "content": "まぁアニメ一気見できるのは嬉しいか",
+        "replies": []
+      },
+      {
+        "id": 338830732,
+        "user": "kaso_heaven",
+        "user_id": 179897462,
+        "datetime": "2026-12-06T06:43:37.000Z",
+        "content": "わかる。「何もできなかったなぁ、」って思う週がほとんどやし",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338830580,
+    "user": "pppp__pp",
+    "user_id": 180014251,
+    "datetime": "2026-12-06T06:40:05.000Z",
+    "content": "深夜スタにあって踏んじまったいつメンいたからまだ合体してるのかと思ったガチごめん",
+    "replies": [
+      {
+        "id": 338830631,
+        "user": "yuto-ba",
+        "user_id": 162125994,
+        "datetime": "2026-12-06T06:41:16.000Z",
+        "content": "ライバル店に殴り込むのは草",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338830531,
+    "user": "gedo_1",
+    "user_id": 167416147,
+    "datetime": "2026-12-06T06:38:56.000Z",
+    "content": "待ってやばい",
+    "replies": []
+  },
+  {
+    "id": 338830453,
+    "user": "gedo_1",
+    "user_id": 167416147,
+    "datetime": "2026-12-06T06:37:32.000Z",
+    "content": "サメライドで一気に3キルその後にメインで1キルでワイプアウトきもちぇ",
+    "replies": []
+  },
+  {
+    "id": 338830305,
+    "user": "yuto-ba",
+    "user_id": 162125994,
+    "datetime": "2026-12-06T06:34:26.000Z",
+    "content": "おーい",
+    "replies": [
+      {
+        "id": 338830510,
+        "user": "gedo_1",
+        "user_id": 167416147,
+        "datetime": "2026-12-06T06:38:33.000Z",
+        "content": "みすった",
+        "replies": []
+      },
+      {
+        "id": 338830524,
+        "user": "Deutsches_Re1ch-sub",
+        "user_id": 176003034,
+        "datetime": "2026-12-06T06:38:50.000Z",
+        "content": "これはひどい",
+        "replies": []
+      },
+      {
+        "id": 338830547,
+        "user": "yuto-ba",
+        "user_id": 162125994,
+        "datetime": "2026-12-06T06:39:19.000Z",
+        "content": "あーあ",
+        "replies": []
+      },
+      {
+        "id": 338830581,
+        "user": "yuto-ba",
+        "user_id": 162125994,
+        "datetime": "2026-12-06T06:40:05.000Z",
+        "content": "いーけないんだいけないんだ\n猫人に言ってやろw",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338830278,
+    "user": "yuto-ba",
+    "user_id": 162125994,
+    "datetime": "2026-12-06T06:33:58.000Z",
+    "content": "みんなーいますかー？",
+    "replies": []
+  },
+  {
+    "id": 338830247,
+    "user": "yuto-ba",
+    "user_id": 162125994,
+    "datetime": "2026-12-06T06:33:18.000Z",
+    "content": "笑",
+    "replies": []
+  },
+  {
+    "id": 338830216,
+    "user": "yuto-ba",
+    "user_id": 162125994,
+    "datetime": "2026-12-06T06:32:37.000Z",
+    "content": "よし",
+    "replies": []
+  },
+  {
+    "id": 338830146,
+    "user": "yuto-ba",
+    "user_id": 162125994,
+    "datetime": "2026-12-06T06:30:51.000Z",
+    "content": "wを何回連続に打てるかチキンレース",
+    "replies": [
+      {
+        "id": 338830465,
+        "user": "yuto-ba",
+        "user_id": 162125994,
+        "datetime": "2026-12-06T06:37:50.000Z",
+        "content": "全滅？",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338830042,
+    "user": "Kagamigawa",
+    "user_id": 175944170,
+    "datetime": "2026-12-06T06:28:51.000Z",
+    "content": "地元の有名心霊スポットに2回言ったことある",
+    "replies": []
+  },
+  {
+    "id": 338829975,
+    "user": "kaso_heaven",
+    "user_id": 179897462,
+    "datetime": "2026-12-06T06:27:15.000Z",
+    "content": "毒うさぎアイコン多いから誰が誰かあんま分かってない",
+    "replies": []
+  },
+  {
+    "id": 338829794,
+    "user": "kira_1852",
+    "user_id": 179430221,
+    "datetime": "2026-12-06T06:23:05.000Z",
+    "content": "https://researchmap.jp/yuya-takahashi 顔もセットで流出した模様(適当)",
+    "replies": [
+      {
+        "id": 338829912,
+        "user": "Yubatouhu",
+        "user_id": 177691323,
+        "datetime": "2026-12-06T06:25:38.000Z",
+        "content": "東大\u0026ctdot;",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338829659,
+    "user": "Yubatouhu",
+    "user_id": 177691323,
+    "datetime": "2026-12-06T06:19:57.000Z",
+    "content": "だれだお前は！",
+    "replies": []
+  },
+  {
+    "id": 338829602,
+    "user": "nekoneko_catdesu",
+    "user_id": 166512384,
+    "datetime": "2026-12-06T06:18:36.000Z",
+    "content": "次の文を日本語に訳しなさい。　\u0026quot;Found all over North America, these animals are excellent hunters, being able to tread most terrain without making a round. Their preferred nesting locations are inside the homes of large animals, where large swarms can adapt easier. You will hear screaming. They stole their voices.\u0026quot;(Google翻訳禁止)",
+    "replies": [
+      {
+        "id": 338830325,
+        "user": "Natu-l_l-",
+        "user_id": 154477694,
+        "datetime": "2026-12-06T06:34:53.000Z",
+        "content": "北アメリカ全域で見つかった動物たちはエクセレント狩人、道なしでのてらってぃん交換ができる。ぷれふぁーどねすちんぐろーかしょんずは大型動物の家の中　でかいすわーむずはあだぷとえあざーだ。　あなたはすくれあみんぐをする　彼らは彼らの声を売る",
+        "replies": []
+      },
+      {
+        "id": 338830335,
+        "user": "Natu-l_l-",
+        "user_id": 154477694,
+        "datetime": "2026-12-06T06:35:05.000Z",
+        "content": "中３レベル",
+        "replies": []
+      },
+      {
+        "id": 338830515,
+        "user": "pkhtrk4",
+        "user_id": 180836054,
+        "datetime": "2026-12-06T06:38:39.000Z",
+        "content": "ぼろぼろでくさ",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338829584,
+    "user": "Blaze_baiii",
+    "user_id": 180875522,
+    "datetime": "2026-12-06T06:18:11.000Z",
+    "content": "フォローしてくれませんか？",
+    "replies": []
+  },
+  {
+    "id": 338829448,
+    "user": "kira_1852",
+    "user_id": 179430221,
+    "datetime": "2026-12-06T06:14:41.000Z",
+    "content": "悪魔合体スタの思い出 https://scratch.mit.edu/studios/52214315/comments/#comments-338745770",
+    "replies": [
+      {
+        "id": 338829500,
+        "user": "Yubatouhu",
+        "user_id": 177691323,
+        "datetime": "2026-12-06T06:15:55.000Z",
+        "content": "高橋だ、だれ",
+        "replies": []
+      },
+      {
+        "id": 338829560,
+        "user": "-Ghetti9",
+        "user_id": 160895950,
+        "datetime": "2026-12-06T06:17:29.000Z",
+        "content": "きのうそれ晒されてるやつ保存しといたわ",
+        "replies": []
+      },
+      {
+        "id": 338829567,
+        "user": "pkhtrk4",
+        "user_id": 180836054,
+        "datetime": "2026-12-06T06:17:39.000Z",
+        "content": "こいつだれ❓️るずじゃないの",
+        "replies": []
+      },
+      {
+        "id": 338829607,
+        "user": "kira_1852",
+        "user_id": 179430221,
+        "datetime": "2026-12-06T06:18:44.000Z",
+        "content": "わかんない",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338829407,
+    "user": "pkhtrk4",
+    "user_id": 180836054,
+    "datetime": "2026-12-06T06:13:53.000Z",
+    "content": "ホロカはカートン買えばほぼ勝ち",
+    "replies": []
+  },
+  {
+    "id": 338829408,
+    "user": "-Ghetti9",
+    "user_id": 160895950,
+    "datetime": "2026-12-06T06:13:52.000Z",
+    "content": "VIVANTの映画ってもうやってたんだ",
+    "replies": []
+  },
+  {
+    "id": 338829402,
+    "user": "Higasiki_801",
+    "user_id": 180008853,
+    "datetime": "2026-12-06T06:13:42.000Z",
+    "content": "感じてる気持ちは　苛立ち",
+    "replies": []
+  },
+  {
+    "id": 338829299,
+    "user": "Deutsches_Re1ch-sub",
+    "user_id": 176003034,
+    "datetime": "2026-12-06T06:11:34.000Z",
+    "content": "藤原も雷鳴ってるよね？知らんけど",
+    "replies": [
+      {
+        "id": 338830766,
+        "user": "kazan-101",
+        "user_id": 179026136,
+        "datetime": "2026-12-06T06:44:24.000Z",
+        "content": "住んでいる地域の特定につながるためノーコメント。",
+        "replies": []
+      },
+      {
+        "id": 338830809,
+        "user": "Deutsches_Re1ch-sub",
+        "user_id": 176003034,
+        "datetime": "2026-12-06T06:45:16.000Z",
+        "content": "何を今更",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338829234,
+    "user": "Yubatouhu",
+    "user_id": 177691323,
+    "datetime": "2026-12-06T06:10:17.000Z",
+    "content": "めちゃくちゃ雷なってる",
+    "replies": [
+      {
+        "id": 338829385,
+        "user": "Deutsches_Re1ch-sub",
+        "user_id": 176003034,
+        "datetime": "2026-12-06T06:13:18.000Z",
+        "content": "福岡\u0026hellip;\u0026hellip;\u0026hellip;？",
+        "replies": []
+      },
+      {
+        "id": 338829483,
+        "user": "Yubatouhu",
+        "user_id": 177691323,
+        "datetime": "2026-12-06T06:15:28.000Z",
+        "content": "違います",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338829225,
+    "user": "pkhtrk4",
+    "user_id": 180836054,
+    "datetime": "2026-12-06T06:10:08.000Z",
+    "content": "おかねがほしい",
+    "replies": [
+      {
+        "id": 338829303,
+        "user": "Yubatouhu",
+        "user_id": 177691323,
+        "datetime": "2026-12-06T06:11:35.000Z",
+        "content": "これ",
+        "replies": []
+      },
+      {
+        "id": 338829661,
+        "user": "yuto-ba",
+        "user_id": 162125994,
+        "datetime": "2026-12-06T06:20:00.000Z",
+        "content": "釒",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338829220,
+    "user": "yuto-ba",
+    "user_id": 162125994,
+    "datetime": "2026-12-06T06:10:04.000Z",
+    "content": "サツマイモタイムっていつ始まりますか？",
+    "replies": [
+      {
+        "id": 338829312,
+        "user": "Yubatouhu",
+        "user_id": 177691323,
+        "datetime": "2026-12-06T06:11:46.000Z",
+        "content": "お前は何を言っているんだ",
+        "replies": []
+      },
+      {
+        "id": 338829418,
+        "user": "-Ghetti9",
+        "user_id": 160895950,
+        "datetime": "2026-12-06T06:14:09.000Z",
+        "content": "2年前くらいに流行ってたやつ",
+        "replies": []
+      },
+      {
+        "id": 338830024,
+        "user": "yuto-ba",
+        "user_id": 162125994,
+        "datetime": "2026-12-06T06:28:23.000Z",
+        "content": "ググレよ",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338829216,
+    "user": "-Ghetti9",
+    "user_id": 160895950,
+    "datetime": "2026-12-06T06:09:58.000Z",
+    "content": "過疎スタって今考えても本当にやばいよな\n昨日とか本名開示してる人いたし",
+    "replies": []
+  },
+  {
+    "id": 338829209,
+    "user": "Yubatouhu",
+    "user_id": 177691323,
+    "datetime": "2026-12-06T06:09:45.000Z",
+    "content": "やべー眠い",
+    "replies": []
+  },
+  {
+    "id": 338829162,
+    "user": "piyopiyo1002",
+    "user_id": 165934031,
+    "datetime": "2026-12-06T06:08:48.000Z",
+    "content": "音ゲー楽しい",
+    "replies": []
+  },
+  {
+    "id": 338829108,
+    "user": "kira_1852",
+    "user_id": 179430221,
+    "datetime": "2026-12-06T06:07:47.000Z",
+    "content": "ヒカキンDVエブリデイ",
+    "replies": [
+      {
+        "id": 338829358,
+        "user": "kaso_heaven",
+        "user_id": 179897462,
+        "datetime": "2026-12-06T06:12:40.000Z",
+        "content": "ツマキン、、俺が救うからな、、、",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338829038,
+    "user": "yuto-ba",
+    "user_id": 162125994,
+    "datetime": "2026-12-06T06:06:33.000Z",
+    "content": "1+1＝",
+    "replies": []
+  },
+  {
+    "id": 338828922,
+    "user": "-Ghetti9",
+    "user_id": 160895950,
+    "datetime": "2026-12-06T06:04:04.000Z",
+    "content": "体育のサッカーで経験者じゃないのになぜかキーパー上手いやつは絶対いる",
+    "replies": []
+  },
+  {
+    "id": 338828863,
+    "user": "syokusenki",
+    "user_id": 144589058,
+    "datetime": "2026-12-06T06:02:59.000Z",
+    "content": "【朗報】親「アイスティーしかなかったけど」",
+    "replies": [
+      {
+        "id": 338828970,
+        "user": "yuto-ba",
+        "user_id": 162125994,
+        "datetime": "2026-12-06T06:04:56.000Z",
+        "content": "\u0026hellip;！",
+        "replies": []
+      },
+      {
+        "id": 338829139,
+        "user": "kaso_heaven",
+        "user_id": 179897462,
+        "datetime": "2026-12-06T06:08:13.000Z",
+        "content": "ちょうど今アイスティーを飲んでたところでびっくりぽっくり",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338828844,
+    "user": "Atlantis_03",
+    "user_id": 146455144,
+    "datetime": "2026-12-06T06:02:42.000Z",
+    "content": "いまここが過疎スタ？お久しぶりでございますなぺです覚えてますか",
+    "replies": []
+  },
+  {
+    "id": 338828706,
+    "user": "Higasiki_801",
+    "user_id": 180008853,
+    "datetime": "2026-12-06T06:00:34.000Z",
+    "content": "正直ネットで個人情報をこれ以上開示するのは危ない。某モロホストさんぐらいの包囲網にしないと。",
+    "replies": [
+      {
+        "id": 338828805,
+        "user": "kazan-101",
+        "user_id": 179026136,
+        "datetime": "2026-12-06T06:02:06.000Z",
+        "content": "そうだよね。",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338828561,
+    "user": "kira_1852",
+    "user_id": 179430221,
+    "datetime": "2026-12-06T05:57:44.000Z",
+    "content": "お\u0026rsquo;\u0026rsquo;っ♡",
+    "replies": [
+      {
+        "id": 338828621,
+        "user": "kaso_heaven",
+        "user_id": 179897462,
+        "datetime": "2026-12-06T05:59:12.000Z",
+        "content": "っ「゛」",
+        "replies": []
+      },
+      {
+        "id": 338828676,
+        "user": "kira_1852",
+        "user_id": 179430221,
+        "datetime": "2026-12-06T06:00:04.000Z",
+        "content": "どう出すの",
+        "replies": []
+      },
+      {
+        "id": 338828698,
+        "user": "Deutsches_Re1ch-sub",
+        "user_id": 176003034,
+        "datetime": "2026-12-06T06:00:24.000Z",
+        "content": "だくてん",
+        "replies": []
+      },
+      {
+        "id": 338828788,
+        "user": "kira_1852",
+        "user_id": 179430221,
+        "datetime": "2026-12-06T06:01:50.000Z",
+        "content": "お゛っ♡できた",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338828554,
+    "user": "Deutsches_Re1ch-sub",
+    "user_id": 176003034,
+    "datetime": "2026-12-06T05:57:41.000Z",
+    "content": "outはオウトだろ！嘔吐は流石にアウトだろ！嘔吐はオートでアウトだろ！嘔吐は食べたものをアウトするんだろ！外に出すんだろ！それはアウトだろ！",
+    "replies": [
+      {
+        "id": 338828638,
+        "user": "yuto-ba",
+        "user_id": 162125994,
+        "datetime": "2026-12-06T05:59:24.000Z",
+        "content": "l miss out",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338828546,
+    "user": "yuto-ba",
+    "user_id": 162125994,
+    "datetime": "2026-12-06T05:57:36.000Z",
+    "content": "悲報　学校のトイレ全部閉めるやつ現る",
+    "replies": []
+  },
+  {
+    "id": 338828433,
+    "user": "Higasiki_801",
+    "user_id": 180008853,
+    "datetime": "2026-12-06T05:55:02.000Z",
+    "content": "絵に時間かかってる人は拡大して描きすぎだんだとおもう　拡大とか回転しないほうが早いよ。",
+    "replies": [
+      {
+        "id": 338828767,
+        "user": "kazan-101",
+        "user_id": 179026136,
+        "datetime": "2026-12-06T06:01:32.000Z",
+        "content": "細かく描くには拡大したほうがいいんだよなぁ。",
+        "replies": []
+      },
+      {
+        "id": 338829214,
+        "user": "Higasiki_801",
+        "user_id": 180008853,
+        "datetime": "2026-12-06T06:09:55.000Z",
+        "content": "細かいところはね。ずっと拡大で描いてたら汚くなるよ",
+        "replies": []
+      },
+      {
+        "id": 338829625,
+        "user": "kazan-101",
+        "user_id": 179026136,
+        "datetime": "2026-12-06T06:19:06.000Z",
+        "content": "ほーん",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338828418,
+    "user": "matsurate0905",
+    "user_id": 172047554,
+    "datetime": "2026-12-06T05:54:42.000Z",
+    "content": "おはようございます",
+    "replies": []
+  },
+  {
+    "id": 338828275,
+    "user": "kaso_heaven",
+    "user_id": 179897462,
+    "datetime": "2026-12-06T05:51:43.000Z",
+    "content": "守護牛を飼いたい",
+    "replies": []
+  },
+  {
+    "id": 338828264,
+    "user": "kira_1852",
+    "user_id": 179430221,
+    "datetime": "2026-12-06T05:51:30.000Z",
+    "content": "この女俺のマンホールｗ",
+    "replies": [
+      {
+        "id": 338828320,
+        "user": "yuto-ba",
+        "user_id": 162125994,
+        "datetime": "2026-12-06T05:52:34.000Z",
+        "content": "路上で張り付いてそうwww.",
+        "replies": []
+      },
+      {
+        "id": 338828362,
+        "user": "kira_1852",
+        "user_id": 179430221,
+        "datetime": "2026-12-06T05:53:25.000Z",
+        "content": "これすき",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338828248,
+    "user": "_YNG",
+    "user_id": 165762672,
+    "datetime": "2026-12-06T05:51:15.000Z",
+    "content": "んおおおおお寝落ち",
+    "replies": []
+  },
+  {
+    "id": 338828158,
+    "user": "agaru-mu",
+    "user_id": 180814283,
+    "datetime": "2026-12-06T05:49:20.000Z",
+    "content": "大先輩はマーガリン食ってそう",
+    "replies": []
+  },
+  {
+    "id": 338828146,
+    "user": "Yubatouhu",
+    "user_id": 177691323,
+    "datetime": "2026-12-06T05:49:06.000Z",
+    "content": "AIアートに拒絶反応がで、でる",
+    "replies": []
+  },
+  {
+    "id": 338828131,
+    "user": "kaso_heaven",
+    "user_id": 179897462,
+    "datetime": "2026-12-06T05:48:52.000Z",
+    "content": "ルーファス❗️",
+    "replies": []
+  },
+  {
+    "id": 338827922,
+    "user": "yuto-ba",
+    "user_id": 162125994,
+    "datetime": "2026-12-06T05:44:20.000Z",
+    "content": "〇〇で恋したい",
+    "replies": [
+      {
+        "id": 338828136,
+        "user": "Deutsches_Re1ch-sub",
+        "user_id": 176003034,
+        "datetime": "2026-12-06T05:48:55.000Z",
+        "content": "https://scratch.mit.edu/discuss/youtube/OH8otpiYam8/\nっ\u0026hellip;ってこと！？",
+        "replies": []
+      },
+      {
+        "id": 338828254,
+        "user": "yuto-ba",
+        "user_id": 162125994,
+        "datetime": "2026-12-06T05:51:23.000Z",
+        "content": "全然違うわw",
+        "replies": []
+      },
+      {
+        "id": 338828312,
+        "user": "Deutsches_Re1ch-sub",
+        "user_id": 176003034,
+        "datetime": "2026-12-06T05:52:26.000Z",
+        "content": "でも\u0026hellip;\u0026bigcirc;\u0026bigcirc;って\u0026hellip;！言ったじゃん!",
+        "replies": []
+      },
+      {
+        "id": 338828386,
+        "user": "yuto-ba",
+        "user_id": 162125994,
+        "datetime": "2026-12-06T05:54:01.000Z",
+        "content": "普通に考えて今の時間にそんなこと言ってるのoutだろ",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338827788,
+    "user": "yuto-ba",
+    "user_id": 162125994,
+    "datetime": "2026-12-06T05:41:31.000Z",
+    "content": "なんか暑ない最近",
+    "replies": [
+      {
+        "id": 338827801,
+        "user": "yuto-ba",
+        "user_id": 162125994,
+        "datetime": "2026-12-06T05:41:48.000Z",
+        "content": "冗談じゃなく",
+        "replies": []
+      },
+      {
+        "id": 338827844,
+        "user": "Deutsches_Re1ch-sub",
+        "user_id": 176003034,
+        "datetime": "2026-12-06T05:42:29.000Z",
+        "content": "こういうことしてたりして地球温暖化が進んでる。",
+        "replies": []
+      },
+      {
+        "id": 338827958,
+        "user": "yuto-ba",
+        "user_id": 162125994,
+        "datetime": "2026-12-06T05:45:05.000Z",
+        "content": "してる間にだろ",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338827766,
+    "user": "aorinngojyu-su",
+    "user_id": 158251428,
+    "datetime": "2026-12-06T05:41:12.000Z",
+    "content": "暇な人はsiipの「オドレテル」聴いてりょ",
+    "replies": []
+  },
+  {
+    "id": 338827738,
+    "user": "hasaku517",
+    "user_id": 148772919,
+    "datetime": "2026-12-06T05:40:44.000Z",
+    "content": "久々に生きた\u0026gt;\u0026gt;\u0026gt;2げっと",
+    "replies": [
+      {
+        "id": 338828393,
+        "user": "Higasiki_801",
+        "user_id": 180008853,
+        "datetime": "2026-12-06T05:54:10.000Z",
+        "content": "スキラッチャー",
+        "replies": []
+      },
+      {
+        "id": 338828460,
+        "user": "_YNG",
+        "user_id": 165762672,
+        "datetime": "2026-12-06T05:55:43.000Z",
+        "content": "熊",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338827736,
+    "user": "nekoneko_catdesu",
+    "user_id": 166512384,
+    "datetime": "2026-12-06T05:40:42.000Z",
+    "content": "http://scratch.mit.edu/get_%69mage/project/1448371195_991x991.l 結構前の年越しスクショ(といっても2024年)",
+    "replies": []
+  },
+  {
+    "id": 338827728,
+    "user": "pkhtrk4",
+    "user_id": 180836054,
+    "datetime": "2026-12-06T05:40:35.000Z",
+    "content": "感覚のテレパス",
+    "replies": []
+  },
+  {
+    "id": 338827628,
+    "user": "hasaku517",
+    "user_id": 148772919,
+    "datetime": "2026-12-06T05:38:04.000Z",
+    "content": "鉛蓄電池とか燃料電池作った人天才だと思ってる",
+    "replies": []
+  },
+  {
+    "id": 338827568,
+    "user": "Yubatouhu",
+    "user_id": 177691323,
+    "datetime": "2026-12-06T05:36:41.000Z",
+    "content": "で、完成したのこれ\nhttps://scratch.mit.edu/get_i%6d%61ge/p%72oject/1448370539_5000x5000.png",
+    "replies": [
+      {
+        "id": 338827646,
+        "user": "Yubatouhu",
+        "user_id": 177691323,
+        "datetime": "2026-12-06T05:38:33.000Z",
+        "content": "ああああああああああ下手すぎる",
+        "replies": []
+      },
+      {
+        "id": 338827704,
+        "user": "Yubatouhu",
+        "user_id": 177691323,
+        "datetime": "2026-12-06T05:40:08.000Z",
+        "content": "3時間クオでこれはおかしい何かの間違い",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338827522,
+    "user": "Yubatouhu",
+    "user_id": 177691323,
+    "datetime": "2026-12-06T05:35:35.000Z",
+    "content": "3時間かけて色塗り等した（これで3時間てヤバすぎでしょ\u0026ctdot;）",
+    "replies": [
+      {
+        "id": 338827539,
+        "user": "aorinngojyu-su",
+        "user_id": 158251428,
+        "datetime": "2026-12-06T05:36:00.000Z",
+        "content": "すごぉ",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338827388,
+    "user": "syokusenki",
+    "user_id": 144589058,
+    "datetime": "2026-12-06T05:32:17.000Z",
+    "content": "牝羊たちは質",
+    "replies": []
+  },
+  {
+    "id": 338827381,
+    "user": "aorinngojyu-su",
+    "user_id": 158251428,
+    "datetime": "2026-12-06T05:32:07.000Z",
+    "content": "siip",
+    "replies": []
+  },
+  {
+    "id": 338827367,
+    "user": "Crater_Pouch-012",
+    "user_id": 175751256,
+    "datetime": "2026-12-06T05:31:52.000Z",
+    "content": "Sup",
+    "replies": []
+  },
+  {
+    "id": 338827358,
+    "user": "Higasiki_801",
+    "user_id": 180008853,
+    "datetime": "2026-12-06T05:31:41.000Z",
+    "content": "たのしいう？",
+    "replies": [
+      {
+        "id": 338827452,
+        "user": "pkhtrk4",
+        "user_id": 180836054,
+        "datetime": "2026-12-06T05:33:40.000Z",
+        "content": "いい間違えただけくぁ",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338827297,
+    "user": "BPM334",
+    "user_id": 180251976,
+    "datetime": "2026-12-06T05:30:40.000Z",
+    "content": "心拍数はみるみる上昇中",
+    "replies": [
+      {
+        "id": 338827364,
+        "user": "HORINISI-KIN",
+        "user_id": 158657510,
+        "datetime": "2026-12-06T05:31:49.000Z",
+        "content": "酸素濃度ぐんぐん低下中",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338827250,
+    "user": "Yubatouhu",
+    "user_id": 177691323,
+    "datetime": "2026-12-06T05:29:41.000Z",
+    "content": "ぐだ子描いてたらいつの間にか14時に\u0026ctdot;",
+    "replies": []
+  },
+  {
+    "id": 338827244,
+    "user": "_run-cat_",
+    "user_id": 179714925,
+    "datetime": "2026-12-06T05:29:26.000Z",
+    "content": "2週間ってながいんだよな",
+    "replies": []
+  },
+  {
+    "id": 338827242,
+    "user": "HORINISI-KIN",
+    "user_id": 158657510,
+    "datetime": "2026-12-06T05:29:26.000Z",
+    "content": "イラストは紫だった",
+    "replies": []
+  },
+  {
+    "id": 338827194,
+    "user": "aorinngojyu-su",
+    "user_id": 158251428,
+    "datetime": "2026-12-06T05:28:18.000Z",
+    "content": "こぬにちは暇",
+    "replies": []
+  },
+  {
+    "id": 338827134,
+    "user": "_run-cat_",
+    "user_id": 179714925,
+    "datetime": "2026-12-06T05:27:13.000Z",
+    "content": "スキラッチャーがほしいだけなのに",
+    "replies": [
+      {
+        "id": 338827198,
+        "user": "chona2021",
+        "user_id": 75263852,
+        "datetime": "2026-12-06T05:28:20.000Z",
+        "content": "スキラッチャー",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338827133,
+    "user": "_run-cat_",
+    "user_id": 179714925,
+    "datetime": "2026-12-06T05:27:12.000Z",
+    "content": "スキラッチャーがほしいだけなのに",
+    "replies": []
+  },
+  {
+    "id": 338827114,
+    "user": "Kagamigawa",
+    "user_id": 175944170,
+    "datetime": "2026-12-06T05:26:56.000Z",
+    "content": "歯派羽葉刃覇",
+    "replies": [
+      {
+        "id": 338827149,
+        "user": "chona2021",
+        "user_id": 75263852,
+        "datetime": "2026-12-06T05:27:24.000Z",
+        "content": "は？",
+        "replies": []
+      },
+      {
+        "id": 338827179,
+        "user": "chona2021",
+        "user_id": 75263852,
+        "datetime": "2026-12-06T05:27:55.000Z",
+        "content": "波を忘れてるぞ",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338827111,
+    "user": "Higasiki_801",
+    "user_id": 180008853,
+    "datetime": "2026-12-06T05:26:54.000Z",
+    "content": "ヘイトキンわたしヘイトキン",
+    "replies": []
+  },
+  {
+    "id": 338827010,
+    "user": "chona2021",
+    "user_id": 75263852,
+    "datetime": "2026-12-06T05:25:06.000Z",
+    "content": "おはこんばんにちはおやすみなさいといれいってくるいただきます",
+    "replies": []
+  },
+  {
+    "id": 338826996,
+    "user": "kaso_heaven",
+    "user_id": 179897462,
+    "datetime": "2026-12-06T05:24:44.000Z",
+    "content": "みんなのスマホの壁紙晒してけ",
+    "replies": [
+      {
+        "id": 338827092,
+        "user": "chona2021",
+        "user_id": 75263852,
+        "datetime": "2026-12-06T05:26:40.000Z",
+        "content": "涼宮ハルヒ",
+        "replies": []
+      },
+      {
+        "id": 338827348,
+        "user": "Higasiki_801",
+        "user_id": 180008853,
+        "datetime": "2026-12-06T05:31:30.000Z",
+        "content": "キャット閃く",
+        "replies": []
+      },
+      {
+        "id": 338827421,
+        "user": "raito_1852",
+        "user_id": 159984265,
+        "datetime": "2026-12-06T05:32:58.000Z",
+        "content": "デフォ",
+        "replies": []
+      },
+      {
+        "id": 338827706,
+        "user": "Deutsches_Re1ch-sub",
+        "user_id": 176003034,
+        "datetime": "2026-12-06T05:40:10.000Z",
+        "content": "https://scratch.mit.edu/get_i%6d%61ge/p%72oject/1448370049_5000x5000.png\n超絶個人情報だから消す",
+        "replies": []
+      },
+      {
+        "id": 338827851,
+        "user": "raito_1852",
+        "user_id": 159984265,
+        "datetime": "2026-12-06T05:42:39.000Z",
+        "content": "ほお",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338826987,
+    "user": "467___",
+    "user_id": 123560468,
+    "datetime": "2026-12-06T05:24:32.000Z",
+    "content": "やる気がどこにもない",
+    "replies": []
+  },
+  {
+    "id": 338826857,
+    "user": "lllIlIll",
+    "user_id": 172192716,
+    "datetime": "2026-12-06T05:22:07.000Z",
+    "content": "lnf-3って誰だっけ",
+    "replies": [
+      {
+        "id": 338827098,
+        "user": "Higasiki_801",
+        "user_id": 180008853,
+        "datetime": "2026-12-06T05:26:43.000Z",
+        "content": "藤原じゃない方のAI返信",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338826804,
+    "user": "Higasiki_801",
+    "user_id": 180008853,
+    "datetime": "2026-12-06T05:21:10.000Z",
+    "content": "フォーラム民「雑談界隈うおw」",
+    "replies": [
+      {
+        "id": 338827082,
+        "user": "Higasiki_801",
+        "user_id": 180008853,
+        "datetime": "2026-12-06T05:26:30.000Z",
+        "content": "これだろ",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338826363,
+    "user": "pkhtrk4",
+    "user_id": 180836054,
+    "datetime": "2026-12-06T05:11:59.000Z",
+    "content": "バッテリーしんでて鬱",
+    "replies": []
+  },
+  {
+    "id": 338826183,
+    "user": "pkhtrk4",
+    "user_id": 180836054,
+    "datetime": "2026-12-06T05:08:21.000Z",
+    "content": "今見てるドラマに田所出てきておわった",
+    "replies": [
+      {
+        "id": 338826231,
+        "user": "pkhtrk4",
+        "user_id": 180836054,
+        "datetime": "2026-12-06T05:09:18.000Z",
+        "content": "しかも結構出てくる",
+        "replies": []
+      },
+      {
+        "id": 338826568,
+        "user": "kaso_heaven",
+        "user_id": 179897462,
+        "datetime": "2026-12-06T05:16:19.000Z",
+        "content": "草",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338826129,
+    "user": "poipoi-3",
+    "user_id": 128374300,
+    "datetime": "2026-12-06T05:07:21.000Z",
+    "content": "ソシャゲはキャラのバフにわけわからん単語つけるな",
+    "replies": []
+  },
+  {
+    "id": 338826064,
+    "user": "lnf-3",
+    "user_id": 179963165,
+    "datetime": "2026-12-06T05:06:04.000Z",
+    "content": "やったー、フォロワー100人超えた！",
+    "replies": []
+  },
+  {
+    "id": 338826020,
+    "user": "kinokoya3",
+    "user_id": 134407656,
+    "datetime": "2026-12-06T05:05:18.000Z",
+    "content": "もちべでなくて",
+    "replies": []
+  },
+  {
+    "id": 338826004,
+    "user": "Kappa_567",
+    "user_id": 142794868,
+    "datetime": "2026-12-06T05:05:06.000Z",
+    "content": "よく見たらDr.Stoneのキリサメってとんでもなく際どい服装してません？",
+    "replies": []
+  },
+  {
+    "id": 338825898,
+    "user": "Higasiki_801",
+    "user_id": 180008853,
+    "datetime": "2026-12-06T05:03:11.000Z",
+    "content": "絵描けるのにAIアイコンの奴　\u0026larr;",
+    "replies": []
+  },
+  {
+    "id": 338825649,
+    "user": "kanagawa_sub",
+    "user_id": 128576096,
+    "datetime": "2026-12-06T04:58:47.000Z",
+    "content": "航空祭終わり",
+    "replies": [
+      {
+        "id": 338825676,
+        "user": "kanagawa_sub",
+        "user_id": 128576096,
+        "datetime": "2026-12-06T04:59:18.000Z",
+        "content": "我孫子で唐揚げうどんでも食べて帰ろ",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338825444,
+    "user": "ZUKUSAN",
+    "user_id": 165810935,
+    "datetime": "2026-12-06T04:54:42.000Z",
+    "content": "meow emoji_gobo_ 10mil emoji apple emoji waffle emoji camera emoji taco emoji sushi emoji broccoli emoji pizza emoji candycorn emoji map emoji compass emoji suitcase emoji binoculars emoji cool-cat emoji aww-cat emoji tongue-out-cat emoji wink-cat emoji lol-cat emoji upside-down-cat emoji huh-cat emoji love-it-cat emoji fav-it-cat emoji rainbow-cat emoji pizza-cat emoji blm emoji",
+    "replies": []
+  },
+  {
+    "id": 338825422,
+    "user": "ZUKUSAN",
+    "user_id": 165810935,
+    "datetime": "2026-12-06T04:54:15.000Z",
+    "content": " \u003cimg src=\"/images/emoji/meow.png\" class=\"emoji\" alt=\"meow emoji\"\u003e_gobo_  \u003cimg src=\"/images/emoji/10mil.png\" class=\"emoji\" alt=\"10mil emoji\"\u003e  \u003cimg src=\"/images/emoji/apple.png\" class=\"emoji\" alt=\"apple emoji\"\u003e \u003cimg src=\"/images/emoji/waffle.png\" class=\"emoji\" alt=\"waffle emoji\"\u003e  \u003cimg src=\"/images/emoji/camera.png\" class=\"emoji\" alt=\"camera emoji\"\u003e  \u003cimg src=\"/images/emoji/taco.png\" class=\"emoji\" alt=\"taco emoji\"\u003e  \u003cimg src=\"/images/emoji/sushi.png\" class=\"emoji\" alt=\"sushi emoji\"\u003e  \u003cimg src=\"/images/emoji/broccoli.png\" class=\"emoji\" alt=\"broccoli emoji\"\u003e  \u003cimg src=\"/images/emoji/pizza.png\" class=\"emoji\" alt=\"pizza emoji\"\u003e  \u003cimg src=\"/images/emoji/candycorn.png\" class=\"emoji\" alt=\"candycorn emoji\"\u003e  \u003cimg src=\"/images/emoji/map.png\" class=\"emoji\" alt=\"map emoji\"\u003e  \u003cimg src=\"/images/emoji/compass.png\" class=\"emoji\" alt=\"compass emoji\"\u003e  \u003cimg src=\"/images/emoji/suitcase.png\" class=\"emoji\" alt=\"suitcase emoji\"\u003e  \u003cimg src=\"/images/emoji/binoculars.png\" class=\"emoji\" alt=\"binoculars emoji\"\u003e  \u003cimg src=\"/images/emoji/cool-cat.png\" class=\"emoji\" alt=\"cool-cat emoji\"\u003e  \u003cimg src=\"/images/emoji/aww-cat.png\" class=\"emoji\" alt=\"aww-cat emoji\"\u003e  \u003cimg src=\"/images/emoji/tongue-out-cat.png\" class=\"emoji\" alt=\"tongue-out-cat emoji\"\u003e \u003cimg src=\"/images/emoji/wink-cat.png\" class=\"emoji\" alt=\"wink-cat emoji\"\u003e \u003cimg src=\"/images/emoji/lol-cat.png\" class=\"emoji\" alt=\"lol-cat emoji\"\u003e \u003cimg src=\"/images/emoji/upside-down-cat.png\" class=\"emoji\" alt=\"upside-down-cat emoji\"\u003e \u003cimg src=\"/images/emoji/huh-cat.png\" class=\"emoji\" alt=\"huh-cat emoji\"\u003e \u003cimg src=\"/images/emoji/love-it-cat.png\" class=\"emoji\" alt=\"love-it-cat emoji\"\u003e \u003cimg src=\"/images/emoji/fav-it-cat.png\" class=\"emoji\" alt=\"fav-it-cat emoji\"\u003e \u003cimg src=\"/images/emoji/rainbow-cat.png\" class=\"emoji\" alt=\"rainbow-cat emoji\"\u003e \u003cimg src=\"/images/emoji/pizza-cat.png\" class=\"emoji\" alt=\"pizza-cat emoji\"\u003e   \u003cimg src=\"/images/emoji/blm.png\" class=\"emoji\" alt=\"blm emoji\"\u003e",
+    "replies": []
+  },
+  {
+    "id": 338825412,
+    "user": "467___",
+    "user_id": 123560468,
+    "datetime": "2026-12-06T04:54:05.000Z",
+    "content": "頼まれごと眠いから無言でやってたら　母になんで悪態つかれなきゃいけないんだと　別に愛想振りまく必要もない気がする",
+    "replies": []
+  },
+  {
+    "id": 338825242,
+    "user": "kaso_heaven",
+    "user_id": 179897462,
+    "datetime": "2026-12-06T04:51:24.000Z",
+    "content": "あのね",
+    "replies": [
+      {
+        "id": 338825690,
+        "user": "0o_RAIRA_o0",
+        "user_id": 176360798,
+        "datetime": "2026-12-06T04:59:34.000Z",
+        "content": "うんうん",
+        "replies": []
+      },
+      {
+        "id": 338825803,
+        "user": "kaso_heaven",
+        "user_id": 179897462,
+        "datetime": "2026-12-06T05:01:27.000Z",
+        "content": "それでね",
+        "replies": []
+      },
+      {
+        "id": 338825835,
+        "user": "-_--_--__--_--",
+        "user_id": 176371449,
+        "datetime": "2026-12-06T05:02:02.000Z",
+        "content": "ほうほう",
+        "replies": []
+      },
+      {
+        "id": 338825863,
+        "user": "0o_RAIRA_o0",
+        "user_id": 176360798,
+        "datetime": "2026-12-06T05:02:36.000Z",
+        "content": "うんうん",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338825002,
+    "user": "1BlockThreeA1",
+    "user_id": 169023226,
+    "datetime": "2026-12-06T04:47:15.000Z",
+    "content": "まあしゃーない歯磨き粉",
+    "replies": []
+  },
+  {
+    "id": 338824738,
+    "user": "Gemini97",
+    "user_id": 167017720,
+    "datetime": "2026-12-06T04:42:45.000Z",
+    "content": "まあチョコミントは歯磨き粉だし",
+    "replies": []
+  },
+  {
+    "id": 338824648,
+    "user": "1BlockThreeA1",
+    "user_id": 169023226,
+    "datetime": "2026-12-06T04:40:53.000Z",
+    "content": "泣いて炭食べるファラオ",
+    "replies": [
+      {
+        "id": 338825450,
+        "user": "agaru-mu",
+        "user_id": 180814283,
+        "datetime": "2026-12-06T04:54:48.000Z",
+        "content": "干からびたならず者",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338824611,
+    "user": "Higasiki_801",
+    "user_id": 180008853,
+    "datetime": "2026-12-06T04:40:19.000Z",
+    "content": "ブクマレットの案募集",
+    "replies": [
+      {
+        "id": 338824646,
+        "user": "Higasiki_801",
+        "user_id": 180008853,
+        "datetime": "2026-12-06T04:40:52.000Z",
+        "content": "過疎スタ系の",
+        "replies": []
+      },
+      {
+        "id": 338826134,
+        "user": "lnf-3",
+        "user_id": 179963165,
+        "datetime": "2026-12-06T05:07:25.000Z",
+        "content": "過去数十件のコメントを漁って、コメントした人で招待されていない人に招待を送るのはどう？",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338824263,
+    "user": "Gemini97",
+    "user_id": 167017720,
+    "datetime": "2026-12-06T04:34:10.000Z",
+    "content": "あれ本物のモク様？",
+    "replies": [
+      {
+        "id": 338824592,
+        "user": "Higasiki_801",
+        "user_id": 180008853,
+        "datetime": "2026-12-06T04:39:58.000Z",
+        "content": "偽じゃね",
+        "replies": []
+      },
+      {
+        "id": 338824831,
+        "user": "Gemini97",
+        "user_id": 167017720,
+        "datetime": "2026-12-06T04:44:21.000Z",
+        "content": "偽か\u0026hellip;",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338824143,
+    "user": "XXR_y2k778",
+    "user_id": 169064170,
+    "datetime": "2026-12-06T04:31:54.000Z",
+    "content": "なんか不具合起こして起動しなくなったps3くんの内蔵SSDをゴニョゴニョしてフーフーしたら復活して髪",
+    "replies": []
+  },
+  {
+    "id": 338824136,
+    "user": "Higasiki_801",
+    "user_id": 180008853,
+    "datetime": "2026-12-06T04:31:44.000Z",
+    "content": "非カマー",
+    "replies": []
+  },
+  {
+    "id": 338824058,
+    "user": "Gemini97",
+    "user_id": 167017720,
+    "datetime": "2026-12-06T04:30:24.000Z",
+    "content": "ATMからひさしぶりに諭吉くん出てきた",
+    "replies": []
+  },
+  {
+    "id": 338823975,
+    "user": "Blaze_baiii",
+    "user_id": 180875522,
+    "datetime": "2026-12-06T04:28:44.000Z",
+    "content": "スクラッチ始めました！！フォローしてくれませんか？",
+    "replies": []
+  },
+  {
+    "id": 338823969,
+    "user": "Deutsches_Re1ch-sub",
+    "user_id": 176003034,
+    "datetime": "2026-12-06T04:28:35.000Z",
+    "content": "おもしゅぎ",
+    "replies": []
+  },
+  {
+    "id": 338823960,
+    "user": "Higasiki_801",
+    "user_id": 180008853,
+    "datetime": "2026-12-06T04:28:27.000Z",
+    "content": "(男姦ヒュ民なんてい) ないです。",
+    "replies": []
+  },
+  {
+    "id": 338823925,
+    "user": "POTATO_129_gen4",
+    "user_id": 165695141,
+    "datetime": "2026-12-06T04:27:40.000Z",
+    "content": "おはよう",
+    "replies": []
+  },
+  {
+    "id": 338823843,
+    "user": "Higasiki_801",
+    "user_id": 180008853,
+    "datetime": "2026-12-06T04:25:50.000Z",
+    "content": "ロブロックスとか好きそう",
+    "replies": []
+  },
+  {
+    "id": 338823656,
+    "user": "XXR_y2k778",
+    "user_id": 169064170,
+    "datetime": "2026-12-06T04:22:23.000Z",
+    "content": "(フォローしてきた垢これてぃれじあか\u0026hellip;❓)",
+    "replies": []
+  },
+  {
+    "id": 338823645,
+    "user": "-_--_--__--_--",
+    "user_id": 176371449,
+    "datetime": "2026-12-06T04:22:10.000Z",
+    "content": "今から英語版ポケモンクリスタルする",
+    "replies": [
+      {
+        "id": 338823833,
+        "user": "Higasiki_801",
+        "user_id": 180008853,
+        "datetime": "2026-12-06T04:25:40.000Z",
+        "content": "持ってるのすごい",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338823487,
+    "user": "Coco_Sawatari",
+    "user_id": 179360025,
+    "datetime": "2026-12-06T04:18:44.000Z",
+    "content": "ねこにんのTwitterみっけた笑笑笑",
+    "replies": []
+  },
+  {
+    "id": 338823483,
+    "user": "Higasiki_801",
+    "user_id": 180008853,
+    "datetime": "2026-12-06T04:18:42.000Z",
+    "content": "りぼんにBL載るらしい",
+    "replies": []
+  },
+  {
+    "id": 338823396,
+    "user": "mokuzyy---",
+    "user_id": 176313149,
+    "datetime": "2026-12-06T04:16:59.000Z",
+    "content": "https://turbowarp.org/668123415/fullscreen\nアモアスやろ",
+    "replies": [
+      {
+        "id": 338823477,
+        "user": "-_--_--__--_--",
+        "user_id": 176371449,
+        "datetime": "2026-12-06T04:18:33.000Z",
+        "content": "ええよ",
+        "replies": []
+      },
+      {
+        "id": 338826311,
+        "user": "-_--_--__--_--",
+        "user_id": 176371449,
+        "datetime": "2026-12-06T05:10:51.000Z",
+        "content": "草",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338822935,
+    "user": "XXR_y2k778",
+    "user_id": 169064170,
+    "datetime": "2026-12-06T04:08:13.000Z",
+    "content": "ウル4の最高難易度リュウに7連続くらいでボコられて萎えて帰ってきた",
+    "replies": [
+      {
+        "id": 338823058,
+        "user": "XXR_y2k778",
+        "user_id": 169064170,
+        "datetime": "2026-12-06T04:10:23.000Z",
+        "content": "もうストレス溜まりまくりだから最後に鉄壁固定砲台要塞プレイして完封してやったわ。CPU風情が二度と逆らうなよ。",
+        "replies": []
+      },
+      {
+        "id": 338823137,
+        "user": "syokusenki",
+        "user_id": 144589058,
+        "datetime": "2026-12-06T04:11:54.000Z",
+        "content": "多分だけどありえんおもろいこと発生してて神",
+        "replies": []
+      },
+      {
+        "id": 338823293,
+        "user": "XXR_y2k778",
+        "user_id": 169064170,
+        "datetime": "2026-12-06T04:14:59.000Z",
+        "content": "こっちは相手がノーゲージ(つまり無料でポンポン撃てるって事です)で撃てる弾と同威力のやつ(ぶつかったら相殺します)と溜め時間があるけど相手がゲージ消費しないと撃てない威力のもの(ぶつかったら私の弾だけ貫通して相手にぶつかります)を無料で撃てる。撃ち合いを交互に繰り返せば相殺できずに通ったダメージで相手は死ぬ。",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338822878,
+    "user": "Higasiki_801",
+    "user_id": 180008853,
+    "datetime": "2026-12-06T04:07:02.000Z",
+    "content": "デジタル依存対策の最適解は無理に辞めようとするんじゃなくて他で没頭できることを探すこと",
+    "replies": []
+  },
+  {
+    "id": 338822775,
+    "user": "_run-cat_",
+    "user_id": 179714925,
+    "datetime": "2026-12-06T04:05:15.000Z",
+    "content": "朝はパン　パンパパン",
+    "replies": []
+  },
+  {
+    "id": 338822762,
+    "user": "-_--_--__--_--",
+    "user_id": 176371449,
+    "datetime": "2026-12-06T04:05:00.000Z",
+    "content": "最近俺とユザネが似てる人を発見したんですよ。そいつがめっちゃ冷笑対象で鬱",
+    "replies": [
+      {
+        "id": 338822879,
+        "user": "Kagamigawa",
+        "user_id": 175944170,
+        "datetime": "2026-12-06T04:07:02.000Z",
+        "content": "垢教えろ",
+        "replies": []
+      },
+      {
+        "id": 338822980,
+        "user": "-_--_--__--_--",
+        "user_id": 176371449,
+        "datetime": "2026-12-06T04:08:59.000Z",
+        "content": "@raito-0392特にコメ欄がキツい",
+        "replies": []
+      },
+      {
+        "id": 338823174,
+        "user": "Kagamigawa",
+        "user_id": 175944170,
+        "datetime": "2026-12-06T04:12:34.000Z",
+        "content": "おお",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338822671,
+    "user": "467___",
+    "user_id": 123560468,
+    "datetime": "2026-12-06T04:03:26.000Z",
+    "content": "友達LINE送り続けてたのに私が爆睡してたから一切既読つけてなかった ごめんさい",
+    "replies": [
+      {
+        "id": 338822855,
+        "user": "syokusenki",
+        "user_id": 144589058,
+        "datetime": "2026-12-06T04:06:43.000Z",
+        "content": "それは寝てる間に送ってきた方が悪い",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338822511,
+    "user": "yugo1207sabu-a",
+    "user_id": 173039957,
+    "datetime": "2026-12-06T04:00:57.000Z",
+    "content": "過疎",
+    "replies": []
+  },
+  {
+    "id": 338822293,
+    "user": "467___",
+    "user_id": 123560468,
+    "datetime": "2026-12-06T03:57:43.000Z",
+    "content": "外が暗いといつまでも寝ちゃう(2度寝したらこんな時間)",
+    "replies": []
+  },
+  {
+    "id": 338821871,
+    "user": "467___",
+    "user_id": 123560468,
+    "datetime": "2026-12-06T03:50:08.000Z",
+    "content": "おはよう",
+    "replies": [
+      {
+        "id": 338821895,
+        "user": "-_--_--__--_--",
+        "user_id": 176371449,
+        "datetime": "2026-12-06T03:50:29.000Z",
+        "content": "おそよう",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338821744,
+    "user": "kazan-101",
+    "user_id": 179026136,
+    "datetime": "2026-12-06T03:48:17.000Z",
+    "content": "オウム事件以前は宗教法人性善説が一般的で、警察も宗教団体が犯罪を起こすことはないという先入観があった。",
+    "replies": []
+  },
+  {
+    "id": 338821718,
+    "user": "-_sado_-",
+    "user_id": 126903299,
+    "datetime": "2026-12-06T03:47:52.000Z",
+    "content": "ねるねるねるねが完成された状態で売ってたら嫌だろ",
+    "replies": []
+  },
+  {
+    "id": 338821551,
+    "user": "pq9q",
+    "user_id": 180856011,
+    "datetime": "2026-12-06T03:45:05.000Z",
+    "content": "別に爆発しても良くないですか",
+    "replies": [
+      {
+        "id": 338821603,
+        "user": "pq9q",
+        "user_id": 180856011,
+        "datetime": "2026-12-06T03:46:02.000Z",
+        "content": "爆発したってべつに良くないですか だった",
+        "replies": []
+      },
+      {
+        "id": 338821619,
+        "user": "-_--_--__--_--",
+        "user_id": 176371449,
+        "datetime": "2026-12-06T03:46:17.000Z",
+        "content": "いいと思うよ",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338821520,
+    "user": "-Ghetti9",
+    "user_id": 160895950,
+    "datetime": "2026-12-06T03:44:34.000Z",
+    "content": "毒うさぎいっぱいいて同一人物なのかよくわかあん",
+    "replies": []
+  },
+  {
+    "id": 338821501,
+    "user": "kaso_heaven",
+    "user_id": 179897462,
+    "datetime": "2026-12-06T03:44:15.000Z",
+    "content": "めしおち",
+    "replies": []
+  },
+  {
+    "id": 338821496,
+    "user": "-Ghetti9",
+    "user_id": 160895950,
+    "datetime": "2026-12-06T03:44:07.000Z",
+    "content": "東リベグロすぎ....",
+    "replies": [
+      {
+        "id": 338822115,
+        "user": "Kappa_567",
+        "user_id": 142794868,
+        "datetime": "2026-12-06T03:54:24.000Z",
+        "content": "そんなグロアニメだったっけ\u0026hellip;",
+        "replies": []
+      },
+      {
+        "id": 338822647,
+        "user": "-Ghetti9",
+        "user_id": 160895950,
+        "datetime": "2026-12-06T04:03:02.000Z",
+        "content": "ブラジル人の人がマイキーにぼこぼこにされてタヒんだ",
+        "replies": []
+      },
+      {
+        "id": 338823573,
+        "user": "Kappa_567",
+        "user_id": 142794868,
+        "datetime": "2026-12-06T04:20:40.000Z",
+        "content": "東リベにブラジル人なんていたっけ\u0026hellip;",
+        "replies": []
+      },
+      {
+        "id": 338827526,
+        "user": "-Ghetti9",
+        "user_id": 160895950,
+        "datetime": "2026-12-06T05:35:39.000Z",
+        "content": "ネタバレ若干あるけど寺野っていうゴツい人",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338821475,
+    "user": "HORINISI-KIN",
+    "user_id": 158657510,
+    "datetime": "2026-12-06T03:43:53.000Z",
+    "content": "10連でピックアップロスレコでたお",
+    "replies": []
+  },
+  {
+    "id": 338821265,
+    "user": "pkhtrk4",
+    "user_id": 180836054,
+    "datetime": "2026-12-06T03:40:29.000Z",
+    "content": "スターって死んだの❓️",
+    "replies": []
+  },
+  {
+    "id": 338821055,
+    "user": "Noshikin",
+    "user_id": 171991532,
+    "datetime": "2026-12-06T03:37:13.000Z",
+    "content": "昨日の合体スタ完走した感想は",
+    "replies": [
+      {
+        "id": 338822491,
+        "user": "yugo1207sabu-a",
+        "user_id": 173039957,
+        "datetime": "2026-12-06T04:00:37.000Z",
+        "content": "元気",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338820802,
+    "user": "hasaku517",
+    "user_id": 148772919,
+    "datetime": "2026-12-06T03:33:44.000Z",
+    "content": "マネの中にも仕事しっかりやってるマネと存在してるだけのマネがいて､自分は存在してるだけのマネだったし最近浮上してないしめんどくさい奴(例:スター)にたまに絡まれたりするからマネやってない",
+    "replies": [
+      {
+        "id": 338820894,
+        "user": "hasaku517",
+        "user_id": 148772919,
+        "datetime": "2026-12-06T03:34:56.000Z",
+        "content": "マネやらない理由は存在してるだけが嫌になったが5で最近浮上してないが4でその他1って感じ",
+        "replies": []
+      },
+      {
+        "id": 338821033,
+        "user": "Noshikin",
+        "user_id": 171991532,
+        "datetime": "2026-12-06T03:36:51.000Z",
+        "content": "草",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338820786,
+    "user": "K-Dryu",
+    "user_id": 167829331,
+    "datetime": "2026-12-06T03:33:28.000Z",
+    "content": "課題は現実的に解ける量ならあればあるほどいい",
+    "replies": []
+  },
+  {
+    "id": 338820758,
+    "user": "K-Dryu",
+    "user_id": 167829331,
+    "datetime": "2026-12-06T03:33:01.000Z",
+    "content": "仕事するのは嫌いじゃないよ",
+    "replies": [
+      {
+        "id": 338820767,
+        "user": "K-Dryu",
+        "user_id": 167829331,
+        "datetime": "2026-12-06T03:33:11.000Z",
+        "content": "やりたいことができればいい",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338820711,
+    "user": "pkhtrk4",
+    "user_id": 180836054,
+    "datetime": "2026-12-06T03:32:20.000Z",
+    "content": "昨日の交流会で向こうからも流れてきた感じ",
+    "replies": []
+  },
+  {
+    "id": 338820670,
+    "user": "kaso_heaven",
+    "user_id": 179897462,
+    "datetime": "2026-12-06T03:31:42.000Z",
+    "content": "眠",
+    "replies": []
+  },
+  {
+    "id": 338820451,
+    "user": "hasaku517",
+    "user_id": 148772919,
+    "datetime": "2026-12-06T03:28:32.000Z",
+    "content": "ぶっちゃけマネになったとて仕事増えるから平が一番",
+    "replies": [
+      {
+        "id": 338820619,
+        "user": "lg549",
+        "user_id": 153397274,
+        "datetime": "2026-12-06T03:30:56.000Z",
+        "content": "たすかに",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338820433,
+    "user": "kaso_heaven",
+    "user_id": 179897462,
+    "datetime": "2026-12-06T03:28:19.000Z",
+    "content": "新井(悪)",
+    "replies": []
+  },
+  {
+    "id": 338820176,
+    "user": "pkhtrk4",
+    "user_id": 180836054,
+    "datetime": "2026-12-06T03:24:28.000Z",
+    "content": "勉強のために引退しようと思ったけどむり",
+    "replies": []
+  },
+  {
+    "id": 338820160,
+    "user": "lnf-3",
+    "user_id": 179963165,
+    "datetime": "2026-12-06T03:24:12.000Z",
+    "content": "小隊ありがとう",
+    "replies": [
+      {
+        "id": 338820812,
+        "user": "K-Dryu",
+        "user_id": 167829331,
+        "datetime": "2026-12-06T03:33:53.000Z",
+        "content": "どいたま〜",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338820063,
+    "user": "pkhtrk4",
+    "user_id": 180836054,
+    "datetime": "2026-12-06T03:22:48.000Z",
+    "content": "かいりゅーありがと",
+    "replies": [
+      {
+        "id": 338820799,
+        "user": "K-Dryu",
+        "user_id": 167829331,
+        "datetime": "2026-12-06T03:33:42.000Z",
+        "content": "どいたま",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338820044,
+    "user": "hasaku517",
+    "user_id": 148772919,
+    "datetime": "2026-12-06T03:22:29.000Z",
+    "content": "いいところにマネのかいりゅーが来たよ！",
+    "replies": []
+  },
+  {
+    "id": 338820021,
+    "user": "HORINISI-KIN",
+    "user_id": 158657510,
+    "datetime": "2026-12-06T03:22:10.000Z",
+    "content": "天使(悪)",
+    "replies": []
+  },
+  {
+    "id": 338819973,
+    "user": "hasaku517",
+    "user_id": 148772919,
+    "datetime": "2026-12-06T03:21:26.000Z",
+    "content": "招待してあげたい元マネ",
+    "replies": []
+  },
+  {
+    "id": 338819972,
+    "user": "K-Dryu",
+    "user_id": 167829331,
+    "datetime": "2026-12-06T03:21:21.000Z",
+    "content": "昨日はお疲れ様でした",
+    "replies": []
+  },
+  {
+    "id": 338819944,
+    "user": "HORINISI-KIN",
+    "user_id": 158657510,
+    "datetime": "2026-12-06T03:20:50.000Z",
+    "content": "A「付き合ってください！」ねこにん「ごめんなさい」A「どうして！？」ねこにん「変化だから」",
+    "replies": []
+  },
+  {
+    "id": 338819799,
+    "user": "-_sado_-",
+    "user_id": 126903299,
+    "datetime": "2026-12-06T03:18:16.000Z",
+    "content": "人間ぶっ殺しゾーン",
+    "replies": []
+  },
+  {
+    "id": 338819779,
+    "user": "lnf-3",
+    "user_id": 179963165,
+    "datetime": "2026-12-06T03:17:51.000Z",
+    "content": "あたいを招待してくれ。さもないとこのスタジオの単位時間当たりのコメント数に変化が生じる。",
+    "replies": []
+  },
+  {
+    "id": 338819709,
+    "user": "pkhtrk4",
+    "user_id": 180836054,
+    "datetime": "2026-12-06T03:16:43.000Z",
+    "content": "マネだれもいないことあんのはっさくってマネじゃないの",
+    "replies": [
+      {
+        "id": 338820017,
+        "user": "hasaku517",
+        "user_id": 148772919,
+        "datetime": "2026-12-06T03:22:08.000Z",
+        "content": "違うよマネだった",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338819515,
+    "user": "pkhtrk4",
+    "user_id": 180836054,
+    "datetime": "2026-12-06T03:13:40.000Z",
+    "content": "招待ください",
+    "replies": [
+      {
+        "id": 338819690,
+        "user": "lnf-3",
+        "user_id": 179963165,
+        "datetime": "2026-12-06T03:16:18.000Z",
+        "content": "あたいもほしい",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338819481,
+    "user": "hasaku517",
+    "user_id": 148772919,
+    "datetime": "2026-12-06T03:13:13.000Z",
+    "content": "武器名:MCX LT 種類:アサルトライフル 射程距離:20m ダメージ倍率:頭0.5 胸0.25 腹と腰:0.2 四肢:0.15",
+    "replies": [
+      {
+        "id": 338819533,
+        "user": "hasaku517",
+        "user_id": 148772919,
+        "datetime": "2026-12-06T03:13:58.000Z",
+        "content": "プロ使用率No.1",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338819339,
+    "user": "-Ghetti9",
+    "user_id": 160895950,
+    "datetime": "2026-12-06T03:11:16.000Z",
+    "content": "https://scratch.mit.edu/get_i%6d%61ge/p%72oject/1448219203_5000x5000.png",
+    "replies": [
+      {
+        "id": 338819464,
+        "user": "lg549",
+        "user_id": 153397274,
+        "datetime": "2026-12-06T03:13:00.000Z",
+        "content": "わろた",
+        "replies": []
+      },
+      {
+        "id": 338819752,
+        "user": "-Ghetti9",
+        "user_id": 160895950,
+        "datetime": "2026-12-06T03:17:32.000Z",
+        "content": "きのうのこめんと",
+        "replies": []
+      },
+      {
+        "id": 338819890,
+        "user": "lg549",
+        "user_id": 153397274,
+        "datetime": "2026-12-06T03:19:59.000Z",
+        "content": "なんかそういえば本名言っても流れ早すぎて反応されないみたいなこと言ってた",
+        "replies": []
+      },
+      {
+        "id": 338821471,
+        "user": "-Ghetti9",
+        "user_id": 160895950,
+        "datetime": "2026-12-06T03:43:52.000Z",
+        "content": "それでだと思う\n本名かはわからん",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338819279,
+    "user": "yomogitti",
+    "user_id": 180548846,
+    "datetime": "2026-12-06T03:10:33.000Z",
+    "content": "なにもやった覚えがねえのに招待された現象あったことあるひとフォローしてあげるｗｗｗ\n今私にそういう現象がおきたのだ・・・",
+    "replies": []
+  },
+  {
+    "id": 338819269,
+    "user": "agaru-mu",
+    "user_id": 180814283,
+    "datetime": "2026-12-06T03:10:21.000Z",
+    "content": "コンビニで5時間くらいマーガリンと思ってそのままガリンガリン食ってそう",
+    "replies": []
+  },
+  {
+    "id": 338819060,
+    "user": "kaeru_ds",
+    "user_id": 165624373,
+    "datetime": "2026-12-06T03:07:19.000Z",
+    "content": "朝起きたらズボン履いてない現象はなに",
+    "replies": [
+      {
+        "id": 338819137,
+        "user": "-Ghetti9",
+        "user_id": 160895950,
+        "datetime": "2026-12-06T03:08:39.000Z",
+        "content": "なんかきも",
+        "replies": []
+      },
+      {
+        "id": 338819225,
+        "user": "kaso_heaven",
+        "user_id": 179897462,
+        "datetime": "2026-12-06T03:09:52.000Z",
+        "content": "A.私が毎晩脱がしてるから",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338818864,
+    "user": "lnf-3",
+    "user_id": 179963165,
+    "datetime": "2026-12-06T03:04:09.000Z",
+    "content": "私はどうすれば招待してもらえる？",
+    "replies": []
+  },
+  {
+    "id": 338818755,
+    "user": "kaso_heaven",
+    "user_id": 179897462,
+    "datetime": "2026-12-06T03:02:08.000Z",
+    "content": "ただいま",
+    "replies": [
+      {
+        "id": 338818899,
+        "user": "lnf-3",
+        "user_id": 179963165,
+        "datetime": "2026-12-06T03:04:44.000Z",
+        "content": "おかえりなさい",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338818573,
+    "user": "Yubatouhu",
+    "user_id": 177691323,
+    "datetime": "2026-12-06T02:59:12.000Z",
+    "content": "おち",
+    "replies": []
+  },
+  {
+    "id": 338818549,
+    "user": "kazan-101",
+    "user_id": 179026136,
+    "datetime": "2026-12-06T02:58:48.000Z",
+    "content": "誰かを猫化した。\nhttps://scratch.mit.edu/projects/1448349050/",
+    "replies": []
+  },
+  {
+    "id": 338818053,
+    "user": "-Ghetti9",
+    "user_id": 160895950,
+    "datetime": "2026-12-06T02:51:49.000Z",
+    "content": "イーフトのBGMセンス良いから聞いてみると良いよ",
+    "replies": []
+  },
+  {
+    "id": 338817820,
+    "user": "arikitarina-kuroari",
+    "user_id": 166852942,
+    "datetime": "2026-12-06T02:48:09.000Z",
+    "content": "過疎",
+    "replies": []
+  },
+  {
+    "id": 338817090,
+    "user": "scnyan-Y-sub",
+    "user_id": 142469496,
+    "datetime": "2026-12-06T02:36:30.000Z",
+    "content": "コメ計測サイトに追加して欲しい機能、不満だった点プロフで募集してるから書いといてね",
+    "replies": []
+  },
+  {
+    "id": 338816981,
+    "user": "AvertLoop",
+    "user_id": 172174103,
+    "datetime": "2026-12-06T02:34:51.000Z",
+    "content": "おはよ",
+    "replies": []
+  },
+  {
+    "id": 338816810,
+    "user": "Deutsches_Re1ch-sub",
+    "user_id": 176003034,
+    "datetime": "2026-12-06T02:32:16.000Z",
+    "content": "フィンセント・",
+    "replies": []
+  },
+  {
+    "id": 338816477,
+    "user": "Yubatouhu",
+    "user_id": 177691323,
+    "datetime": "2026-12-06T02:26:49.000Z",
+    "content": "ごっほ",
+    "replies": []
+  },
+  {
+    "id": 338816424,
+    "user": "IIlIIllIl",
+    "user_id": 153682603,
+    "datetime": "2026-12-06T02:25:57.000Z",
+    "content": "顎2時間でテスト終わり　暇だからどこか行こうかな　あきる野とか",
+    "replies": []
+  },
+  {
+    "id": 338816229,
+    "user": "Yubatouhu",
+    "user_id": 177691323,
+    "datetime": "2026-12-06T02:22:59.000Z",
+    "content": "オラァ！（怒）",
+    "replies": []
+  },
+  {
+    "id": 338816080,
+    "user": "latest66",
+    "user_id": 180826877,
+    "datetime": "2026-12-06T02:20:30.000Z",
+    "content": "こんにちは",
+    "replies": []
+  },
+  {
+    "id": 338816075,
+    "user": "Nini_san",
+    "user_id": 173495832,
+    "datetime": "2026-12-06T02:20:26.000Z",
+    "content": "無いのなら作ればいいよ薄い本",
+    "replies": []
+  },
+  {
+    "id": 338815861,
+    "user": "hasaku517",
+    "user_id": 148772919,
+    "datetime": "2026-12-06T02:17:07.000Z",
+    "content": "あまあまな自衛隊式懸垂が最高で3回くらいしかできなくて終わり",
+    "replies": []
+  },
+  {
+    "id": 338815854,
+    "user": "BY75715",
+    "user_id": 169780984,
+    "datetime": "2026-12-06T02:17:03.000Z",
+    "content": "スランプになろう！！！",
+    "replies": []
+  },
+  {
+    "id": 338815710,
+    "user": "Yubatouhu",
+    "user_id": 177691323,
+    "datetime": "2026-12-06T02:14:47.000Z",
+    "content": "おは",
+    "replies": [
+      {
+        "id": 338815912,
+        "user": "kazan-101",
+        "user_id": 179026136,
+        "datetime": "2026-12-06T02:18:00.000Z",
+        "content": "おっは",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338815548,
+    "user": "hasaku517",
+    "user_id": 148772919,
+    "datetime": "2026-12-06T02:11:59.000Z",
+    "content": "先生「じゃぁこの表にある半反応式覚えてね〜やり方は丸暗記するかやり方を覚えてその場で自分で作るかの二択です｡個人的にやり方覚えてその場で作る方が楽です」クラスのみんな「こんなのできるわけない\u0026hellip;\u0026hellip;」\u0026rarr;今　クラスのみんな「半反応式書けないはまずいぞ」",
+    "replies": [
+      {
+        "id": 338815570,
+        "user": "hasaku517",
+        "user_id": 148772919,
+        "datetime": "2026-12-06T02:12:35.000Z",
+        "content": "なんやかんやで覚えてる半反応式と鉛蓄電池の全体の反応式",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338815397,
+    "user": "miyasugi",
+    "user_id": 175194310,
+    "datetime": "2026-12-06T02:09:07.000Z",
+    "content": "彼女と寝落ち通話してしまって",
+    "replies": [
+      {
+        "id": 338815541,
+        "user": "kazan-101",
+        "user_id": 179026136,
+        "datetime": "2026-12-06T02:11:54.000Z",
+        "content": "若い子はいいよな。オレなんか異性と通話を2時間以上したことがない。",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338814938,
+    "user": "lg549",
+    "user_id": 153397274,
+    "datetime": "2026-12-06T01:59:59.000Z",
+    "content": "もういやや",
+    "replies": [
+      {
+        "id": 338814995,
+        "user": "kazan-101",
+        "user_id": 179026136,
+        "datetime": "2026-12-06T02:01:03.000Z",
+        "content": "なにがあった",
+        "replies": []
+      },
+      {
+        "id": 338815108,
+        "user": "lg549",
+        "user_id": 153397274,
+        "datetime": "2026-12-06T02:03:24.000Z",
+        "content": "宿題したくないだけ",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338814923,
+    "user": "lnf-3",
+    "user_id": 179963165,
+    "datetime": "2026-12-06T01:59:38.000Z",
+    "content": "招待してくれよぉ",
+    "replies": []
+  },
+  {
+    "id": 338814857,
+    "user": "upot_",
+    "user_id": 179357328,
+    "datetime": "2026-12-06T01:58:29.000Z",
+    "content": "うすうす",
+    "replies": []
+  },
+  {
+    "id": 338814588,
+    "user": "Higasiki_801",
+    "user_id": 180008853,
+    "datetime": "2026-12-06T01:54:21.000Z",
+    "content": "誰か悪魔合体スタ招待して",
+    "replies": []
+  },
+  {
+    "id": 338814251,
+    "user": "Higasiki_801",
+    "user_id": 180008853,
+    "datetime": "2026-12-06T01:48:10.000Z",
+    "content": "STにヘルプ送ったらちょっと待ってろってメールきた",
+    "replies": [
+      {
+        "id": 338814512,
+        "user": "Higasiki_801",
+        "user_id": 180008853,
+        "datetime": "2026-12-06T01:53:09.000Z",
+        "content": "今見たらなんか返信きてたは　結局よくわからなかったけど",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338814236,
+    "user": "lnf-3",
+    "user_id": 179963165,
+    "datetime": "2026-12-06T01:47:51.000Z",
+    "content": "招待してほしい。",
+    "replies": []
+  },
+  {
+    "id": 338814141,
+    "user": "piyopiyo1002",
+    "user_id": 165934031,
+    "datetime": "2026-12-06T01:46:11.000Z",
+    "content": "寒い",
+    "replies": []
+  },
+  {
+    "id": 338813893,
+    "user": "rnarn_circle",
+    "user_id": 161904925,
+    "datetime": "2026-12-06T01:42:15.000Z",
+    "content": "おはよう",
+    "replies": []
+  },
+  {
+    "id": 338813884,
+    "user": "piyopiyo1002",
+    "user_id": 165934031,
+    "datetime": "2026-12-06T01:42:05.000Z",
+    "content": "海へ行きたい",
+    "replies": []
+  },
+  {
+    "id": 338813733,
+    "user": "1BlockThreeA1",
+    "user_id": 169023226,
+    "datetime": "2026-12-06T01:39:34.000Z",
+    "content": "ベトナム含めワイの周りフットワーク軽いやつ多すぎる",
+    "replies": [
+      {
+        "id": 338813778,
+        "user": "1BlockThreeA1",
+        "user_id": 169023226,
+        "datetime": "2026-12-06T01:40:22.000Z",
+        "content": "例:撮り鉄のためにタイへ 撮り鉄のために韓国へ 何すんのか知らんけど今日北九州行ってるやつ",
+        "replies": []
+      },
+      {
+        "id": 338813882,
+        "user": "Deutsches_Re1ch-sub",
+        "user_id": 176003034,
+        "datetime": "2026-12-06T01:42:02.000Z",
+        "content": "藤原オフに決まってる",
+        "replies": []
+      },
+      {
+        "id": 338814966,
+        "user": "kazan-101",
+        "user_id": 179026136,
+        "datetime": "2026-12-06T02:00:24.000Z",
+        "content": "おいでよ。今日はずっとスマホポチポチする予定",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338813710,
+    "user": "Higasiki_801",
+    "user_id": 180008853,
+    "datetime": "2026-12-06T01:39:14.000Z",
+    "content": "カービィ絵師ってカービィが好きなのかカービィ好きな自分が好きなのかどっちなの　たぶんほとんど後者だろうが",
+    "replies": [
+      {
+        "id": 338813823,
+        "user": "Deutsches_Re1ch-sub",
+        "user_id": 176003034,
+        "datetime": "2026-12-06T01:41:04.000Z",
+        "content": "あ、\n@Kappa_567",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338813510,
+    "user": "sakai0219No5",
+    "user_id": 126906705,
+    "datetime": "2026-12-06T01:35:41.000Z",
+    "content": "おはようだぜ",
+    "replies": []
+  },
+  {
+    "id": 338813494,
+    "user": "IIlIIllIl",
+    "user_id": 153682603,
+    "datetime": "2026-12-06T01:35:28.000Z",
+    "content": "選択問題の数学難しすぎて萎えた",
+    "replies": [
+      {
+        "id": 338813627,
+        "user": "kazan-101",
+        "user_id": 179026136,
+        "datetime": "2026-12-06T01:37:34.000Z",
+        "content": "おｔ",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338813181,
+    "user": "piyopiyo1002",
+    "user_id": 165934031,
+    "datetime": "2026-12-06T01:30:43.000Z",
+    "content": "おはざいます",
+    "replies": []
+  },
+  {
+    "id": 338813052,
+    "user": "Noshikin",
+    "user_id": 171991532,
+    "datetime": "2026-12-06T01:28:19.000Z",
+    "content": "しねようございます",
+    "replies": []
+  },
+  {
+    "id": 338812915,
+    "user": "-Ghetti9",
+    "user_id": 160895950,
+    "datetime": "2026-12-06T01:26:10.000Z",
+    "content": "オカンに痴漢はアカン",
+    "replies": []
+  },
+  {
+    "id": 338812807,
+    "user": "lnf-3",
+    "user_id": 179963165,
+    "datetime": "2026-12-06T01:24:20.000Z",
+    "content": "新しいアカウント作ってやり直すしかないんかなぁ\u0026hellip;",
+    "replies": []
+  },
+  {
+    "id": 338812616,
+    "user": "-Ghetti9",
+    "user_id": 160895950,
+    "datetime": "2026-12-06T01:20:52.000Z",
+    "content": "デスゲーム全国38位",
+    "replies": []
+  },
+  {
+    "id": 338812593,
+    "user": "_run-cat_",
+    "user_id": 179714925,
+    "datetime": "2026-12-06T01:20:33.000Z",
+    "content": "米ブロ食らってたの忘れてた",
+    "replies": []
+  },
+  {
+    "id": 338812448,
+    "user": "LUTERA_506",
+    "user_id": 172962073,
+    "datetime": "2026-12-06T01:17:40.000Z",
+    "content": "そんひちは",
+    "replies": []
+  },
+  {
+    "id": 338812304,
+    "user": "juugokun-15",
+    "user_id": 161103492,
+    "datetime": "2026-12-06T01:15:39.000Z",
+    "content": "命を賭けたら賭博罪なんのかな(落ち)",
+    "replies": []
+  },
+  {
+    "id": 338812271,
+    "user": "supineko_0821",
+    "user_id": 174855108,
+    "datetime": "2026-12-06T01:15:10.000Z",
+    "content": "おはようございました",
+    "replies": []
+  },
+  {
+    "id": 338812215,
+    "user": "lg549",
+    "user_id": 153397274,
+    "datetime": "2026-12-06T01:14:26.000Z",
+    "content": "自主学習のネタくれ",
+    "replies": [
+      {
+        "id": 338812236,
+        "user": "lg549",
+        "user_id": 153397274,
+        "datetime": "2026-12-06T01:14:45.000Z",
+        "content": "小５でもできるので",
+        "replies": []
+      },
+      {
+        "id": 338813033,
+        "user": "kazan-101",
+        "user_id": 179026136,
+        "datetime": "2026-12-06T01:27:59.000Z",
+        "content": "「世界の宗教を比較してみた！」",
+        "replies": []
+      },
+      {
+        "id": 338813641,
+        "user": "Deutsches_Re1ch-sub",
+        "user_id": 176003034,
+        "datetime": "2026-12-06T01:37:46.000Z",
+        "content": "強い",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338812204,
+    "user": "Kagamigawa",
+    "user_id": 175944170,
+    "datetime": "2026-12-06T01:14:23.000Z",
+    "content": "この世で一番嫌いなもの 寝落ち",
+    "replies": []
+  },
+  {
+    "id": 338812066,
+    "user": "pq9q",
+    "user_id": 180856011,
+    "datetime": "2026-12-06T01:12:39.000Z",
+    "content": "どぱどぱ〜どぱどぱ〜",
+    "replies": []
+  },
+  {
+    "id": 338811936,
+    "user": "maimodserver",
+    "user_id": 176862479,
+    "datetime": "2026-12-06T01:10:51.000Z",
+    "content": "モザイクなんて相当荒くなければ薄目で見たら見える",
+    "replies": []
+  },
+  {
+    "id": 338811922,
+    "user": "juugokun-15",
+    "user_id": 161103492,
+    "datetime": "2026-12-06T01:10:45.000Z",
+    "content": "入塾理由にスマホゲーいくつか入れてもらおうと思うんだけど良いのない?",
+    "replies": [
+      {
+        "id": 338812592,
+        "user": "-Ghetti9",
+        "user_id": 160895950,
+        "datetime": "2026-12-06T01:20:32.000Z",
+        "content": "イーフト",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338811921,
+    "user": "lg549",
+    "user_id": 153397274,
+    "datetime": "2026-12-06T01:10:43.000Z",
+    "content": "合併楽しかったな",
+    "replies": []
+  },
+  {
+    "id": 338811832,
+    "user": "nicoichi_wan1yui",
+    "user_id": 172418551,
+    "datetime": "2026-12-06T01:09:40.000Z",
+    "content": "しゃっくり止まんない",
+    "replies": [
+      {
+        "id": 338811893,
+        "user": "lg549",
+        "user_id": 153397274,
+        "datetime": "2026-12-06T01:10:30.000Z",
+        "content": "がんばれ",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338811523,
+    "user": "Higasiki_801",
+    "user_id": 180008853,
+    "datetime": "2026-12-06T01:05:18.000Z",
+    "content": "正直ふめいよとオフするかどうかも怪しいけどSDは行ってみたい　イベントっつって誤魔化せる",
+    "replies": []
+  },
+  {
+    "id": 338811516,
+    "user": "allm10",
+    "user_id": 174758383,
+    "datetime": "2026-12-06T01:05:15.000Z",
+    "content": "もう合併終わったんだ",
+    "replies": []
+  },
+  {
+    "id": 338811444,
+    "user": "Deutsches_Re1ch-sub",
+    "user_id": 176003034,
+    "datetime": "2026-12-06T01:04:17.000Z",
+    "content": "ガチアサリを故意に池ぽちゃされるようなゲームですよスプラは。",
+    "replies": []
+  },
+  {
+    "id": 338811303,
+    "user": "_run-cat_",
+    "user_id": 179714925,
+    "datetime": "2026-12-06T01:02:24.000Z",
+    "content": "stスキラッチャーくれ",
+    "replies": []
+  },
+  {
+    "id": 338811054,
+    "user": "hechima_chan",
+    "user_id": 160759297,
+    "datetime": "2026-12-06T00:59:07.000Z",
+    "content": "https://scratch.mit.edu/projects/1250843583 宣伝",
+    "replies": []
+  },
+  {
+    "id": 338811010,
+    "user": "supineko_0821",
+    "user_id": 174855108,
+    "datetime": "2026-12-06T00:58:28.000Z",
+    "content": "おはようございます",
+    "replies": [
+      {
+        "id": 338811173,
+        "user": "HONNROU",
+        "user_id": 180336309,
+        "datetime": "2026-12-06T01:00:36.000Z",
+        "content": "おは",
+        "replies": []
+      },
+      {
+        "id": 338811611,
+        "user": "juugokun-15",
+        "user_id": 161103492,
+        "datetime": "2026-12-06T01:06:31.000Z",
+        "content": "おはごさ",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338811001,
+    "user": "juugokun-15",
+    "user_id": 161103492,
+    "datetime": "2026-12-06T00:58:18.000Z",
+    "content": "学校の全校生徒集めてマリカ大会とかフォトナとかをしたかった...(絶命)",
+    "replies": []
+  },
+  {
+    "id": 338810993,
+    "user": "_cix",
+    "user_id": 164751379,
+    "datetime": "2026-12-06T00:58:08.000Z",
+    "content": "昨日はありがとうございました‼️",
+    "replies": []
+  },
+  {
+    "id": 338810980,
+    "user": "hasaku517",
+    "user_id": 148772919,
+    "datetime": "2026-12-06T00:57:58.000Z",
+    "content": "スプラって部位ごとにダメージ倍率が違うとないの？",
+    "replies": [
+      {
+        "id": 338811233,
+        "user": "lg549",
+        "user_id": 153397274,
+        "datetime": "2026-12-06T01:01:27.000Z",
+        "content": "ないと思う",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338810889,
+    "user": "_run-cat_",
+    "user_id": 179714925,
+    "datetime": "2026-12-06T00:56:37.000Z",
+    "content": "でけた",
+    "replies": []
+  },
+  {
+    "id": 338810867,
+    "user": "hechima_chan",
+    "user_id": 160759297,
+    "datetime": "2026-12-06T00:56:17.000Z",
+    "content": "ちょーーーー久しぶりにこのあかはいった　まだ生きててすごい",
+    "replies": []
+  },
+  {
+    "id": 338810659,
+    "user": "Nisiki_108",
+    "user_id": 167243954,
+    "datetime": "2026-12-06T00:53:11.000Z",
+    "content": "創作なら大体なんでもできます(適当)",
+    "replies": []
+  },
+  {
+    "id": 338810584,
+    "user": "SAD3-",
+    "user_id": 167022648,
+    "datetime": "2026-12-06T00:52:05.000Z",
+    "content": "スプラトゥーン3を約5分前に始めたんだけど、ナワバリでおすすめの武器ありますか？",
+    "replies": [
+      {
+        "id": 338810652,
+        "user": "juugokun-15",
+        "user_id": 161103492,
+        "datetime": "2026-12-06T00:53:07.000Z",
+        "content": "金モデラー",
+        "replies": []
+      },
+      {
+        "id": 338810721,
+        "user": "SAD3-",
+        "user_id": 167022648,
+        "datetime": "2026-12-06T00:54:03.000Z",
+        "content": "ありがとうございます\nスプラシューター強いですか？",
+        "replies": []
+      },
+      {
+        "id": 338810765,
+        "user": "lg549",
+        "user_id": 153397274,
+        "datetime": "2026-12-06T00:54:54.000Z",
+        "content": "エイムがよければ",
+        "replies": []
+      },
+      {
+        "id": 338810792,
+        "user": "SAD3-",
+        "user_id": 167022648,
+        "datetime": "2026-12-06T00:55:25.000Z",
+        "content": "エイムが悪い場合は？",
+        "replies": []
+      },
+      {
+        "id": 338810824,
+        "user": "juugokun-15",
+        "user_id": 161103492,
+        "datetime": "2026-12-06T00:55:54.000Z",
+        "content": "プロが使うと強い(当たり前)エイムが良い人なら普通に使いこなせると思ふ",
+        "replies": []
+      },
+      {
+        "id": 338810908,
+        "user": "SAD3-",
+        "user_id": 167022648,
+        "datetime": "2026-12-06T00:56:57.000Z",
+        "content": "お風呂がうざいです",
+        "replies": []
+      },
+      {
+        "id": 338811206,
+        "user": "lg549",
+        "user_id": 153397274,
+        "datetime": "2026-12-06T01:01:09.000Z",
+        "content": "お風呂は潜伏してやるのがきもちええで",
+        "replies": []
+      },
+      {
+        "id": 338811237,
+        "user": "SAD3-",
+        "user_id": 167022648,
+        "datetime": "2026-12-06T01:01:32.000Z",
+        "content": "わかりました",
+        "replies": []
+      },
+      {
+        "id": 338811426,
+        "user": "lg549",
+        "user_id": 153397274,
+        "datetime": "2026-12-06T01:04:04.000Z",
+        "content": "がんばれ",
+        "replies": []
+      },
+      {
+        "id": 338811521,
+        "user": "juugokun-15",
+        "user_id": 161103492,
+        "datetime": "2026-12-06T01:05:17.000Z",
+        "content": "ハイドラ使いになろう",
+        "replies": []
+      },
+      {
+        "id": 338811564,
+        "user": "SAD3-",
+        "user_id": 167022648,
+        "datetime": "2026-12-06T01:05:55.000Z",
+        "content": "強い？",
+        "replies": []
+      },
+      {
+        "id": 338811733,
+        "user": "juugokun-15",
+        "user_id": 161103492,
+        "datetime": "2026-12-06T01:08:10.000Z",
+        "content": "重量級で射程と火力と連射力あるから距離取ると強い",
+        "replies": []
+      },
+      {
+        "id": 338811820,
+        "user": "SAD3-",
+        "user_id": 167022648,
+        "datetime": "2026-12-06T01:09:24.000Z",
+        "content": "さっきの試合、17キル2デスだった",
+        "replies": []
+      },
+      {
+        "id": 338811999,
+        "user": "juugokun-15",
+        "user_id": 161103492,
+        "datetime": "2026-12-06T01:11:44.000Z",
+        "content": "始めて5分でそれはえぐい誇って良いよ",
+        "replies": []
+      },
+      {
+        "id": 338812416,
+        "user": "SAD3-",
+        "user_id": 167022648,
+        "datetime": "2026-12-06T01:17:12.000Z",
+        "content": "弓を使った",
+        "replies": []
+      },
+      {
+        "id": 338813362,
+        "user": "IIlIIllIl",
+        "user_id": 153682603,
+        "datetime": "2026-12-06T01:33:36.000Z",
+        "content": "ボールドマーカー",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338810527,
+    "user": "AvertLoop",
+    "user_id": 172174103,
+    "datetime": "2026-12-06T00:51:14.000Z",
+    "content": "実家のような安心感",
+    "replies": []
+  },
+  {
+    "id": 338810428,
+    "user": "kitigaipingu-",
+    "user_id": 177580955,
+    "datetime": "2026-12-06T00:49:49.000Z",
+    "content": "どーしよっかな",
+    "replies": []
+  },
+  {
+    "id": 338810420,
+    "user": "Nisiki_108",
+    "user_id": 167243954,
+    "datetime": "2026-12-06T00:49:42.000Z",
+    "content": "https://scratch.mit.edu/projects/1273887860 例のやつです",
+    "replies": [
+      {
+        "id": 338810491,
+        "user": "Nisiki_108",
+        "user_id": 167243954,
+        "datetime": "2026-12-06T00:50:42.000Z",
+        "content": "過疎猫凛音",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338810214,
+    "user": "Deutsches_Re1ch-sub",
+    "user_id": 176003034,
+    "datetime": "2026-12-06T00:46:28.000Z",
+    "content": "味方弱しぎ！スプラトゥーンは100vs100か1vs1にしろ‼️",
+    "replies": [
+      {
+        "id": 338810598,
+        "user": "lg549",
+        "user_id": 153397274,
+        "datetime": "2026-12-06T00:52:15.000Z",
+        "content": "極端",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338809929,
+    "user": "karupisusinja",
+    "user_id": 174851857,
+    "datetime": "2026-12-06T00:41:45.000Z",
+    "content": "るるが過疎だからきたらこっちもまあ過疎、おわた",
+    "replies": []
+  },
+  {
+    "id": 338809578,
+    "user": "IIlIIllIl",
+    "user_id": 153682603,
+    "datetime": "2026-12-06T00:36:17.000Z",
+    "content": "テストなのに熱い紅茶しかなくて終わった　後４教科　数学の選択問題は死ぬ",
+    "replies": [
+      {
+        "id": 338809634,
+        "user": "IIlIIllIl",
+        "user_id": 153682603,
+        "datetime": "2026-12-06T00:36:57.000Z",
+        "content": "教室暑いし紅茶暑い",
+        "replies": []
+      },
+      {
+        "id": 338809771,
+        "user": "Noshikin",
+        "user_id": 171991532,
+        "datetime": "2026-12-06T00:39:05.000Z",
+        "content": "おはよしきん",
+        "replies": []
+      },
+      {
+        "id": 338813332,
+        "user": "IIlIIllIl",
+        "user_id": 153682603,
+        "datetime": "2026-12-06T01:33:01.000Z",
+        "content": "おはよう",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338809563,
+    "user": "Noshikin",
+    "user_id": 171991532,
+    "datetime": "2026-12-06T00:36:08.000Z",
+    "content": "スタジオコメ数計測のシステムがわからない",
+    "replies": [
+      {
+        "id": 338810220,
+        "user": "lg549",
+        "user_id": 153397274,
+        "datetime": "2026-12-06T00:46:35.000Z",
+        "content": "ね",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338809453,
+    "user": "Higasiki_801",
+    "user_id": 180008853,
+    "datetime": "2026-12-06T00:34:37.000Z",
+    "content": "4月ぐらいに作った作品をまだ公開してない　タイミング掴めなくなった",
+    "replies": [
+      {
+        "id": 338809463,
+        "user": "Higasiki_801",
+        "user_id": 180008853,
+        "datetime": "2026-12-06T00:34:48.000Z",
+        "content": "今しようかな",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338809340,
+    "user": "Deutsches_Re1ch-sub",
+    "user_id": 176003034,
+    "datetime": "2026-12-06T00:33:04.000Z",
+    "content": "スキラッチャー4文字垢とかたくさんある。",
+    "replies": []
+  },
+  {
+    "id": 338809265,
+    "user": "_run-cat_",
+    "user_id": 179714925,
+    "datetime": "2026-12-06T00:32:02.000Z",
+    "content": "すきらっちゃーはまだか！",
+    "replies": []
+  },
+  {
+    "id": 338809222,
+    "user": "hys7",
+    "user_id": 180859128,
+    "datetime": "2026-12-06T00:31:24.000Z",
+    "content": "またしょうかん！",
+    "replies": []
+  },
+  {
+    "id": 338809157,
+    "user": "50ka",
+    "user_id": 180857152,
+    "datetime": "2026-12-06T00:30:35.000Z",
+    "content": "しょうかん！",
+    "replies": []
+  },
+  {
+    "id": 338809119,
+    "user": "yugo1207sabu-a",
+    "user_id": 173039957,
+    "datetime": "2026-12-06T00:29:57.000Z",
+    "content": "ないとふぃーばーのせいでめっちゃ過疎に見える",
+    "replies": [
+      {
+        "id": 338809279,
+        "user": "Noshikin",
+        "user_id": 171991532,
+        "datetime": "2026-12-06T00:32:15.000Z",
+        "content": "草",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338808960,
+    "user": "e331_d2d3",
+    "user_id": 150911810,
+    "datetime": "2026-12-06T00:27:50.000Z",
+    "content": "眠い",
+    "replies": []
+  },
+  {
+    "id": 338808952,
+    "user": "0o_RAIRA_o0",
+    "user_id": 176360798,
+    "datetime": "2026-12-06T00:27:44.000Z",
+    "content": "おはよ",
+    "replies": []
+  },
+  {
+    "id": 338808901,
+    "user": "pq9q",
+    "user_id": 180856011,
+    "datetime": "2026-12-06T00:26:51.000Z",
+    "content": "自分のコメは消せないし",
+    "replies": [
+      {
+        "id": 338808933,
+        "user": "pq9q",
+        "user_id": 180856011,
+        "datetime": "2026-12-06T00:27:28.000Z",
+        "content": "招待はできないし",
+        "replies": []
+      },
+      {
+        "id": 338808965,
+        "user": "pq9q",
+        "user_id": 180856011,
+        "datetime": "2026-12-06T00:27:59.000Z",
+        "content": "コメ感覚は異様に長いし",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338808780,
+    "user": "Deutsches_Re1ch-sub",
+    "user_id": 176003034,
+    "datetime": "2026-12-06T00:25:20.000Z",
+    "content": "荒らされそうだから\u0026hellip;",
+    "replies": []
+  },
+  {
+    "id": 338808731,
+    "user": "pq9q",
+    "user_id": 180856011,
+    "datetime": "2026-12-06T00:24:41.000Z",
+    "content": "せっかくなんで育てる",
+    "replies": []
+  },
+  {
+    "id": 338808726,
+    "user": "lnf-3",
+    "user_id": 179963165,
+    "datetime": "2026-12-06T00:24:38.000Z",
+    "content": "うー、キュレーターから削除されたよおおお",
+    "replies": []
+  },
+  {
+    "id": 338808332,
+    "user": "-YAKINIKU-BENTO-",
+    "user_id": 145163470,
+    "datetime": "2026-12-06T00:19:23.000Z",
+    "content": "あと25時間か\u0026hellip;",
+    "replies": []
+  },
+  {
+    "id": 338808290,
+    "user": "hasaku517",
+    "user_id": 148772919,
+    "datetime": "2026-12-06T00:18:58.000Z",
+    "content": "水素化ナトリウム",
+    "replies": []
+  },
+  {
+    "id": 338808281,
+    "user": "-YAKINIKU-BENTO-",
+    "user_id": 145163470,
+    "datetime": "2026-12-06T00:18:52.000Z",
+    "content": "おは",
+    "replies": []
+  },
+  {
+    "id": 338808163,
+    "user": "kazan-101",
+    "user_id": 179026136,
+    "datetime": "2026-12-06T00:17:10.000Z",
+    "content": "なんと、腕立伏せ連続100回達成",
+    "replies": []
+  },
+  {
+    "id": 338808107,
+    "user": "juugokun-15",
+    "user_id": 161103492,
+    "datetime": "2026-12-06T00:16:31.000Z",
+    "content": "アニメ版GTOのopめちゃかっこいいな",
+    "replies": []
+  },
+  {
+    "id": 338807819,
+    "user": "Higasiki_801",
+    "user_id": 180008853,
+    "datetime": "2026-12-06T00:12:41.000Z",
+    "content": "https://scratch.mit.edu/discuss/youtube/Cr5aDhw6V5c/ すごすぎ、ゥ",
+    "replies": []
+  },
+  {
+    "id": 338807759,
+    "user": "lnf-3",
+    "user_id": 179963165,
+    "datetime": "2026-12-06T00:11:51.000Z",
+    "content": "@kt_felice これ、あたいのアカウント",
+    "replies": []
+  },
+  {
+    "id": 338807637,
+    "user": "k7558",
+    "user_id": 175563117,
+    "datetime": "2026-12-06T00:10:08.000Z",
+    "content": "こんにちは新参です。",
+    "replies": []
+  },
+  {
+    "id": 338807453,
+    "user": "Higasiki_801",
+    "user_id": 180008853,
+    "datetime": "2026-12-06T00:07:54.000Z",
+    "content": "タボワってカスタム拡張機能なんてあるのか　暇だからAIにコード書かせて使ってみようかな",
+    "replies": [
+      {
+        "id": 338807469,
+        "user": "-Ghetti9",
+        "user_id": 160895950,
+        "datetime": "2026-12-06T00:08:07.000Z",
+        "content": "そんなんできんだ",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338807341,
+    "user": "Noshikin",
+    "user_id": 171991532,
+    "datetime": "2026-12-06T00:06:11.000Z",
+    "content": "てか、白黒見たいな企画したくない？",
+    "replies": []
+  },
+  {
+    "id": 338807260,
+    "user": "-Ghetti9",
+    "user_id": 160895950,
+    "datetime": "2026-12-06T00:05:05.000Z",
+    "content": "うほ",
+    "replies": []
+  },
+  {
+    "id": 338807261,
+    "user": "kitigaipingu-",
+    "user_id": 177580955,
+    "datetime": "2026-12-06T00:05:05.000Z",
+    "content": "年越し前11時くらいからVCどうすか",
+    "replies": []
+  },
+  {
+    "id": 338807071,
+    "user": "lnf-3",
+    "user_id": 179963165,
+    "datetime": "2026-12-06T00:02:12.000Z",
+    "content": "招待よろしく",
+    "replies": [
+      {
+        "id": 338807138,
+        "user": "Higasiki_801",
+        "user_id": 180008853,
+        "datetime": "2026-12-06T00:03:22.000Z",
+        "content": "だめです",
+        "replies": []
+      },
+      {
+        "id": 338807251,
+        "user": "lnf-3",
+        "user_id": 179963165,
+        "datetime": "2026-12-06T00:04:56.000Z",
+        "content": "仮にあたいが招待されても、荒らせるのはせいぜいプロジェクト欄ぐらいだけど、、、",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338807051,
+    "user": "Higasiki_801",
+    "user_id": 180008853,
+    "datetime": "2026-12-06T00:01:53.000Z",
+    "content": "友達が姦ヒュ民なの普通につらい",
+    "replies": []
+  },
+  {
+    "id": 338806916,
+    "user": "Noshikin",
+    "user_id": 171991532,
+    "datetime": "2026-12-05T23:59:56.000Z",
+    "content": "おは",
+    "replies": [
+      {
+        "id": 338806930,
+        "user": "Deutsches_Re1ch-sub",
+        "user_id": 176003034,
+        "datetime": "2026-12-06T00:00:09.000Z",
+        "content": "おは",
+        "replies": []
+      },
+      {
+        "id": 338807021,
+        "user": "Noshikin",
+        "user_id": 171991532,
+        "datetime": "2026-12-06T00:01:26.000Z",
+        "content": "あ、あざらしの怒涛の追い上げに対して逃げ切れず２位だった（報告）",
+        "replies": []
+      },
+      {
+        "id": 338807079,
+        "user": "Deutsches_Re1ch-sub",
+        "user_id": 176003034,
+        "datetime": "2026-12-06T00:02:23.000Z",
+        "content": "見た。逆にあざらしは1581件も何を言ったんだ",
+        "replies": []
+      },
+      {
+        "id": 338807292,
+        "user": "Noshikin",
+        "user_id": 171991532,
+        "datetime": "2026-12-06T00:05:29.000Z",
+        "content": "最後の方は地名連呼",
+        "replies": []
+      },
+      {
+        "id": 338807321,
+        "user": "Deutsches_Re1ch-sub",
+        "user_id": 176003034,
+        "datetime": "2026-12-06T00:05:54.000Z",
+        "content": "強ぇ",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338806122,
+    "user": "nicoichi_wan1yui",
+    "user_id": 172418551,
+    "datetime": "2026-12-05T23:49:08.000Z",
+    "content": "VC行きたかったー昨日寝ちゃったよー",
+    "replies": []
+  },
+  {
+    "id": 338806021,
+    "user": "soukit",
+    "user_id": 139012274,
+    "datetime": "2026-12-05T23:47:40.000Z",
+    "content": "招待されてるの知らなくて今開いたら招待されてたｗ",
+    "replies": []
+  },
+  {
+    "id": 338805958,
+    "user": "juniti12311231",
+    "user_id": 129885901,
+    "datetime": "2026-12-05T23:46:50.000Z",
+    "content": "VCアツかったなまじで",
+    "replies": []
+  },
+  {
+    "id": 338805780,
+    "user": "lnf-3",
+    "user_id": 179963165,
+    "datetime": "2026-12-05T23:44:13.000Z",
+    "content": "過疎スタ民を随時フォローしている",
+    "replies": []
+  },
+  {
+    "id": 338805703,
+    "user": "naitomario",
+    "user_id": 94286565,
+    "datetime": "2026-12-05T23:42:56.000Z",
+    "content": "あいにく昨日は塾だったもんで",
+    "replies": []
+  },
+  {
+    "id": 338805553,
+    "user": "pu-i",
+    "user_id": 178795611,
+    "datetime": "2026-12-05T23:40:38.000Z",
+    "content": "こんにちゃ",
+    "replies": []
+  },
+  {
+    "id": 338805533,
+    "user": "nicoichi_wan1yui",
+    "user_id": 172418551,
+    "datetime": "2026-12-05T23:40:18.000Z",
+    "content": "昨日めっちゃ楽しかった！！",
+    "replies": []
+  },
+  {
+    "id": 338805474,
+    "user": "-Ghetti9",
+    "user_id": 160895950,
+    "datetime": "2026-12-05T23:39:31.000Z",
+    "content": "小林奏理さん(小6)",
+    "replies": []
+  },
+  {
+    "id": 338805331,
+    "user": "Higasiki_801",
+    "user_id": 180008853,
+    "datetime": "2026-12-05T23:37:25.000Z",
+    "content": "小さい頃アニポケのXY(世代ではない)見てたけどゲーム始めたのはつい最近",
+    "replies": []
+  },
+  {
+    "id": 338805307,
+    "user": "Yuki-Kita",
+    "user_id": 179268632,
+    "datetime": "2026-12-05T23:37:04.000Z",
+    "content": "人が少ない",
+    "replies": []
+  },
+  {
+    "id": 338805143,
+    "user": "perper0722",
+    "user_id": 172406069,
+    "datetime": "2026-12-05T23:34:18.000Z",
+    "content": "昨日は過密でしたね　こっちに来てみました",
+    "replies": [
+      {
+        "id": 338805291,
+        "user": "Yuki-Kita",
+        "user_id": 179268632,
+        "datetime": "2026-12-05T23:36:50.000Z",
+        "content": "おっそうだな",
+        "replies": []
+      },
+      {
+        "id": 338805863,
+        "user": "perper0722",
+        "user_id": 172406069,
+        "datetime": "2026-12-05T23:45:20.000Z",
+        "content": "なんでこっちいるんだよ",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338805114,
+    "user": "nicoichi_wan1yui",
+    "user_id": 172418551,
+    "datetime": "2026-12-05T23:33:48.000Z",
+    "content": "おはよ",
+    "replies": []
+  },
+  {
+    "id": 338804599,
+    "user": "Higasiki_801",
+    "user_id": 180008853,
+    "datetime": "2026-12-05T23:25:52.000Z",
+    "content": "任天堂は淫夢厨",
+    "replies": []
+  },
+  {
+    "id": 338804578,
+    "user": "juugokun-15",
+    "user_id": 161103492,
+    "datetime": "2026-12-05T23:25:33.000Z",
+    "content": "コメブロされるとダミー通知がずっと来るのうざいよね",
+    "replies": []
+  },
+  {
+    "id": 338804550,
+    "user": "1BlockThreeA1",
+    "user_id": 169023226,
+    "datetime": "2026-12-05T23:25:08.000Z",
+    "content": "ルカルカナイトフィーバーでしたね",
+    "replies": []
+  },
+  {
+    "id": 338804541,
+    "user": "agaru-mu",
+    "user_id": 180814283,
+    "datetime": "2026-12-05T23:25:01.000Z",
+    "content": "あれ正式に実装したら過疎スタってどうなるんスか",
+    "replies": []
+  },
+  {
+    "id": 338804322,
+    "user": "-Ghetti9",
+    "user_id": 160895950,
+    "datetime": "2026-12-05T23:21:17.000Z",
+    "content": "俺って何位だった?\n",
+    "replies": [
+      {
+        "id": 338804412,
+        "user": "Deutsches_Re1ch-sub",
+        "user_id": 176003034,
+        "datetime": "2026-12-05T23:22:43.000Z",
+        "content": "25",
+        "replies": []
+      },
+      {
+        "id": 338804608,
+        "user": "-Ghetti9",
+        "user_id": 160895950,
+        "datetime": "2026-12-05T23:26:02.000Z",
+        "content": "まあまあやね\n",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338804203,
+    "user": "Higasiki_801",
+    "user_id": 180008853,
+    "datetime": "2026-12-05T23:19:33.000Z",
+    "content": "ポケモン！\u0026times;可哀想に！ ムチっとスタンプ",
+    "replies": []
+  },
+  {
+    "id": 338804195,
+    "user": "1BlockThreeA1",
+    "user_id": 169023226,
+    "datetime": "2026-12-05T23:19:28.000Z",
+    "content": "被返信600超えはワイのみ",
+    "replies": []
+  },
+  {
+    "id": 338804060,
+    "user": "1BlockThreeA1",
+    "user_id": 169023226,
+    "datetime": "2026-12-05T23:17:43.000Z",
+    "content": "1000コメント以上は4人ですか\u0026hellip;",
+    "replies": []
+  },
+  {
+    "id": 338804035,
+    "user": "Higasiki_801",
+    "user_id": 180008853,
+    "datetime": "2026-12-05T23:17:21.000Z",
+    "content": "「FF外から失礼します」　20年代前ぐらいのツイートこればっかで驚いた",
+    "replies": []
+  },
+  {
+    "id": 338804004,
+    "user": "kanagawa_sub",
+    "user_id": 128576096,
+    "datetime": "2026-12-05T23:16:52.000Z",
+    "content": "https://scratch.mit.edu/get_i%6d%61ge/p%72oject/1448318353_5000x5000.png 百里基地ついた",
+    "replies": [
+      {
+        "id": 338804044,
+        "user": "1BlockThreeA1",
+        "user_id": 169023226,
+        "datetime": "2026-12-05T23:17:25.000Z",
+        "content": "ええな",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338803856,
+    "user": "IIlIIllIl",
+    "user_id": 153682603,
+    "datetime": "2026-12-05T23:14:56.000Z",
+    "content": "9時間あったら2000-いけました(迫真)",
+    "replies": []
+  },
+  {
+    "id": 338803791,
+    "user": "1BlockThreeA1",
+    "user_id": 169023226,
+    "datetime": "2026-12-05T23:13:57.000Z",
+    "content": "ちなみにこのサイトは誰が作ったの？",
+    "replies": [
+      {
+        "id": 338803936,
+        "user": "Higasiki_801",
+        "user_id": 180008853,
+        "datetime": "2026-12-05T23:15:58.000Z",
+        "content": "アレなんだっけ　イーロンが某ポーズしてるアイコンの",
+        "replies": []
+      },
+      {
+        "id": 338803956,
+        "user": "1BlockThreeA1",
+        "user_id": 169023226,
+        "datetime": "2026-12-05T23:16:17.000Z",
+        "content": "あれね",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338803730,
+    "user": "Deutsches_Re1ch-sub",
+    "user_id": 176003034,
+    "datetime": "2026-12-05T23:13:09.000Z",
+    "content": "まぁ、三時間でここまで入ったんで、褒めて",
+    "replies": []
+  },
+  {
+    "id": 338803609,
+    "user": "1BlockThreeA1",
+    "user_id": 169023226,
+    "datetime": "2026-12-05T23:11:25.000Z",
+    "content": "上位4人で2割のコメントである",
+    "replies": [
+      {
+        "id": 338803633,
+        "user": "IIlIIllIl",
+        "user_id": 153682603,
+        "datetime": "2026-12-05T23:11:45.000Z",
+        "content": "計測サイトどこ教えて",
+        "replies": []
+      },
+      {
+        "id": 338803658,
+        "user": "1BlockThreeA1",
+        "user_id": 169023226,
+        "datetime": "2026-12-05T23:12:07.000Z",
+        "content": "https://akumagattai-comment.onrender.com/",
+        "replies": []
+      },
+      {
+        "id": 338803718,
+        "user": "IIlIIllIl",
+        "user_id": 153682603,
+        "datetime": "2026-12-05T23:12:58.000Z",
+        "content": "年越しいけたらいきます",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338803518,
+    "user": "1BlockThreeA1",
+    "user_id": 169023226,
+    "datetime": "2026-12-05T23:10:01.000Z",
+    "content": "素晴らしい成果でしたね",
+    "replies": []
+  },
+  {
+    "id": 338803461,
+    "user": "fumeiyo",
+    "user_id": 140499563,
+    "datetime": "2026-12-05T23:08:50.000Z",
+    "content": "部活行ってくる",
+    "replies": []
+  },
+  {
+    "id": 338803449,
+    "user": "fumeiyo",
+    "user_id": 140499563,
+    "datetime": "2026-12-05T23:08:40.000Z",
+    "content": "確認して",
+    "replies": []
+  },
+  {
+    "id": 338803443,
+    "user": "HORINISI-KIN",
+    "user_id": 158657510,
+    "datetime": "2026-12-05T23:08:36.000Z",
+    "content": "ラヴ",
+    "replies": []
+  },
+  {
+    "id": 338803383,
+    "user": "fumeiyo",
+    "user_id": 140499563,
+    "datetime": "2026-12-05T23:07:35.000Z",
+    "content": "https://scratch.mit.edu/projects/1448261135/",
+    "replies": []
+  },
+  {
+    "id": 338803370,
+    "user": "fumeiyo",
+    "user_id": 140499563,
+    "datetime": "2026-12-05T23:07:22.000Z",
+    "content": "https://scratch.mit.edu/projects/1448311455/",
+    "replies": []
+  },
+  {
+    "id": 338803332,
+    "user": "IIlIIllIl",
+    "user_id": 153682603,
+    "datetime": "2026-12-05T23:06:42.000Z",
+    "content": "過疎スタ廃人は受験終わったら復帰する",
+    "replies": []
+  },
+  {
+    "id": 338803237,
+    "user": "Higasiki_801",
+    "user_id": 180008853,
+    "datetime": "2026-12-05T23:05:12.000Z",
+    "content": "まだ浸ってる(全然浮上してないけど)",
+    "replies": []
+  },
+  {
+    "id": 338803182,
+    "user": "IIlIIllIl",
+    "user_id": 153682603,
+    "datetime": "2026-12-05T23:04:24.000Z",
+    "content": "テスト死ぬ死ぬ死ぬ",
+    "replies": []
+  },
+  {
+    "id": 338803062,
+    "user": "Deutsches_Re1ch-sub",
+    "user_id": 176003034,
+    "datetime": "2026-12-05T23:02:44.000Z",
+    "content": "どういうことだってばよ。あざらしえぐしゅぎ‼️",
+    "replies": [
+      {
+        "id": 338803188,
+        "user": "Deutsches_Re1ch-sub",
+        "user_id": 176003034,
+        "datetime": "2026-12-05T23:04:27.000Z",
+        "content": "めっっっっちゃ楽しかった。ふめいよに感謝",
+        "replies": []
+      },
+      {
+        "id": 338803484,
+        "user": "fumeiyo",
+        "user_id": 140499563,
+        "datetime": "2026-12-05T23:09:19.000Z",
+        "content": "懸念点いっぱいあるから改善もするよ",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338802786,
+    "user": "kaso_heaven",
+    "user_id": 179897462,
+    "datetime": "2026-12-05T22:58:44.000Z",
+    "content": "部活にい、きます",
+    "replies": [
+      {
+        "id": 338802853,
+        "user": "lnf-3",
+        "user_id": 179963165,
+        "datetime": "2026-12-05T22:59:40.000Z",
+        "content": "まるで「いきます」がコメ風呂対象みたいじゃねえかｗｗｗｗｗ",
+        "replies": []
+      },
+      {
+        "id": 338803007,
+        "user": "TenpyouTumugi",
+        "user_id": 162263910,
+        "datetime": "2026-12-05T23:01:57.000Z",
+        "content": "行ってらっしゃい。気をつけてね。",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338802658,
+    "user": "lnf-3",
+    "user_id": 179963165,
+    "datetime": "2026-12-05T22:56:40.000Z",
+    "content": "アイスが来たぞー！",
+    "replies": []
+  },
+  {
+    "id": 338802198,
+    "user": "IIlIIllIl",
+    "user_id": 153682603,
+    "datetime": "2026-12-05T22:48:53.000Z",
+    "content": "今日の北辰で偏差値64取らなきゃ推薦取れないってマジで言ってる？やばい死ぬ",
+    "replies": []
+  },
+  {
+    "id": 338802181,
+    "user": "IIlIIllIl",
+    "user_id": 153682603,
+    "datetime": "2026-12-05T22:48:34.000Z",
+    "content": "何北辰テスト前の勉強で死んでたらコメ数のやつあったの　しね(唐突)",
+    "replies": []
+  },
+  {
+    "id": 338802126,
+    "user": "kaso_heaven",
+    "user_id": 179897462,
+    "datetime": "2026-12-05T22:47:32.000Z",
+    "content": "おは",
+    "replies": []
+  },
+  {
+    "id": 338802002,
+    "user": "fumeiyo",
+    "user_id": 140499563,
+    "datetime": "2026-12-05T22:45:17.000Z",
+    "content": "つかれた",
+    "replies": []
+  },
+  {
+    "id": 338801780,
+    "user": "kitigaipingu-",
+    "user_id": 177580955,
+    "datetime": "2026-12-05T22:41:21.000Z",
+    "content": "https://scratch.mit.edu/projects/1448177943/",
+    "replies": []
+  },
+  {
+    "id": 338801766,
+    "user": "nifuuu769",
+    "user_id": 138401245,
+    "datetime": "2026-12-05T22:41:03.000Z",
+    "content": "おはよー",
+    "replies": []
+  },
+  {
+    "id": 338801424,
+    "user": "Compass-14",
+    "user_id": 173036294,
+    "datetime": "2026-12-05T22:33:25.000Z",
+    "content": "ランキングのやつって何だ？",
+    "replies": []
+  },
+  {
+    "id": 338801367,
+    "user": "kitigaipingu-",
+    "user_id": 177580955,
+    "datetime": "2026-12-05T22:32:18.000Z",
+    "content": "過疎スタ普通に一人で2万とかいってる奴がいて",
+    "replies": [
+      {
+        "id": 338801396,
+        "user": "kitigaipingu-",
+        "user_id": 177580955,
+        "datetime": "2026-12-05T22:32:52.000Z",
+        "content": "にうスクでぇ(迫真)",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338801323,
+    "user": "kitigaipingu-",
+    "user_id": 177580955,
+    "datetime": "2026-12-05T22:31:20.000Z",
+    "content": "おはよう",
+    "replies": []
+  },
+  {
+    "id": 338801249,
+    "user": "-_tobuneko_-",
+    "user_id": 175923393,
+    "datetime": "2026-12-05T22:29:44.000Z",
+    "content": "あざらしとやなぎの追い上げがえぐかった",
+    "replies": [
+      {
+        "id": 338802026,
+        "user": "fumeiyo",
+        "user_id": 140499563,
+        "datetime": "2026-12-05T22:45:37.000Z",
+        "content": "不適合パワー",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338801224,
+    "user": "-_tobuneko_-",
+    "user_id": 175923393,
+    "datetime": "2026-12-05T22:29:14.000Z",
+    "content": "返信数は同率5位なのね",
+    "replies": []
+  },
+  {
+    "id": 338801159,
+    "user": "-_tobuneko_-",
+    "user_id": 175923393,
+    "datetime": "2026-12-05T22:28:08.000Z",
+    "content": "最終7位ありがとナス❗️",
+    "replies": []
+  },
+  {
+    "id": 338800667,
+    "user": "pu-i",
+    "user_id": 178795611,
+    "datetime": "2026-12-05T22:19:39.000Z",
+    "content": "こんにちゃぁ",
+    "replies": []
+  },
+  {
+    "id": 338800158,
+    "user": "YamabukiGonzo",
+    "user_id": 180234385,
+    "datetime": "2026-12-05T22:10:54.000Z",
+    "content": "同じく模試なので",
+    "replies": []
+  },
+  {
+    "id": 338800155,
+    "user": "sa-ta-andagi",
+    "user_id": 121238512,
+    "datetime": "2026-12-05T22:10:51.000Z",
+    "content": "ねむいからにどねしてくる",
+    "replies": []
+  },
+  {
+    "id": 338799934,
+    "user": "fumeiyo",
+    "user_id": 140499563,
+    "datetime": "2026-12-05T22:06:59.000Z",
+    "content": "閉め忘れたけど誰も気づかなかったのでセーフ",
+    "replies": []
+  },
+  {
+    "id": 338799877,
+    "user": "Compass-14",
+    "user_id": 173036294,
+    "datetime": "2026-12-05T22:05:57.000Z",
+    "content": "模試なんで土日やのに早起き　まぁじでいきたくない",
+    "replies": []
+  },
+  {
+    "id": 338799674,
+    "user": "pui3",
+    "user_id": 177736120,
+    "datetime": "2026-12-05T22:02:42.000Z",
+    "content": "こんにちは！！",
+    "replies": [
+      {
+        "id": 338799696,
+        "user": "Compass-14",
+        "user_id": 173036294,
+        "datetime": "2026-12-05T22:03:08.000Z",
+        "content": "こん",
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 338799572,
+    "user": "Compass-14",
+    "user_id": 173036294,
+    "datetime": "2026-12-05T22:01:03.000Z",
+    "content": "いちこめ",
+    "replies": []
+  },
+  {
+    "id": 338790034,
+    "user": "1BlockThreeA1",
+    "user_id": 169023226,
+    "datetime": "2026-12-05T18:16:35.000Z",
+    "content": "https://scratch.mit.edu/studios/51165977/ こちらへ",
+    "replies": []
+  },
+  {
     "id": 338781789,
     "user": "mark2-CELICA80",
     "user_id": 176313053,
@@ -759,6 +5273,14 @@
         "user_id": 128032731,
         "datetime": "2026-12-05T08:57:25.000Z",
         "content": "っmってなんだよ日本語話せよ",
+        "replies": []
+      },
+      {
+        "id": 338791847,
+        "user": "Stealth-Rock",
+        "user_id": 173583397,
+        "datetime": "2026-12-05T18:57:41.000Z",
+        "content": "えっど",
         "replies": []
       }
     ]
@@ -2709,6 +7231,14 @@
         "user_id": 128032731,
         "datetime": "2026-12-05T06:25:31.000Z",
         "content": "久しぶりに見た気がする",
+        "replies": []
+      },
+      {
+        "id": 338825752,
+        "user": "-5th",
+        "user_id": 175539147,
+        "datetime": "2026-12-06T05:00:35.000Z",
+        "content": "お久しぶりです",
         "replies": []
       }
     ]
